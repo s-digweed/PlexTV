@@ -152,7 +152,7 @@ https://epg.provider.plex.tv/library/parts/698f7631338300003d436270-666e1820ce73
 #EXTINF:-1 channel-id="plex-64a355697d24564fba37bab8" tvg-id="64a355697d24564fba37bab8" tvg-name="Ideas En 5 Minutos" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png" group-title="En Español",Ideas En 5 Minutos
 https://amg02051-soulpublishing-amg02051c3-plex-us-694.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-698a76cdd77c25ac0d681bb9" tvg-id="698a76cdd77c25ac0d681bb9" tvg-name="Inside Outside" tvg-logo="https://provider-static.plex.tv/epg/cms/production/be657a9a-eb29-4ee4-8217-c8dccc85c70e/InsideOutside_DarkLogo__1_.png" group-title="Food, Home & Culture",Inside Outside
-https://epg.provider.plex.tv/library/parts/698f7631338300003d436270-698a76cdd77c25ac0d681bb9.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
+https://b935b2aa.wurl.com/playlist.m3u8
 #EXTINF:-1 channel-id="plex-69011e71d320237a5a2d9f63" tvg-id="69011e71d320237a5a2d9f63" tvg-name="INTER 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/57fe10fd-e61b-4796-9afa-1cb853548709/channel_logo_dark.png_-_Ingrid_Barresi.png" group-title="Sports",INTER 24/7
 https://amg27604-amg27604c1-amgplt0021.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0021/playlist.m3u8
 #EXTINF:-1 channel-id="plex-688d3402a6fe30698ab42007" tvg-id="688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="En Español",ITV Deportes
