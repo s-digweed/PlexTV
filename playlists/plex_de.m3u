@@ -73,7 +73,7 @@ https://epg.provider.plex.tv/library/parts/635177ecff6cd5445d7f9b0b-6ad262c45374
 https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-plexinternational/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Food, Home & Culture",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Comedy",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Comedy",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Sports",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -185,10 +185,10 @@ https://linear-914.frequency.stream/mt/plex/914/hls/master/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/635177ecff6cd5445d7f9b0b-666e1820ce73ed6023b55a11.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-64a355697d24564fba37bab8" tvg-id="64a355697d24564fba37bab8" tvg-name="Ideas En 5 Minutos" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png" group-title="En Español",Ideas En 5 Minutos
 https://amg02051-soulpublishing-amg02051c3-plex-us-694.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-plexus/playlist.m3u8
-#EXTINF:-1 channel-id="plex-6674c3c0a9c715b93ca6ca94" tvg-id="6674c3c0a9c715b93ca6ca94" tvg-name="INFAST" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4666b637-4f08-4851-810f-1c6c455ec5f6/INFAST_logo_dark_-_brittany_benton.png" group-title="Reality",INFAST
-https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-69011e71d320237a5a2d9f63" tvg-id="69011e71d320237a5a2d9f63" tvg-name="INTER 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/57fe10fd-e61b-4796-9afa-1cb853548709/channel_logo_dark.png_-_Ingrid_Barresi.png" group-title="Sports",INTER 24/7
 https://amg27604-amg27604c1-amgplt0021.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0021/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6674c3c0a9c715b93ca6ca94" tvg-id="6674c3c0a9c715b93ca6ca94" tvg-name="IRONBOAR TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/088c1606-a936-4e67-a234-b5d8d1eef17c/IRONBOAR_Logo_Portrait_ColorRDX.png" group-title="Reality",IRONBOAR TV
+https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-688d3402a6fe30698ab42007" tvg-id="688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="En Español",ITV Deportes
 https://amg01602-amg01602c3-plex-us-9222.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-itvdeportes-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6ad261db5374a1e72d134622" tvg-id="6ad261db5374a1e72d134622" tvg-name="JAIL" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5dc3875f-b112-48a3-a39c-4a62fa5bd485/Jail_channel_logo_4c_1500x1000RDX.png" group-title="True Crime",JAIL

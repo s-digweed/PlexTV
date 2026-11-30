@@ -67,14 +67,14 @@ https://amg01923-odk-amg01923c19-plex-us-8639.playouts.now.amagi.tv/playlist/amg
 https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5fc705e2a2236e002d69f36d-us" tvg-id="5fc705e2a2236e002d69f36d" tvg-name="AMC Thrillers" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6e7af423114c9f735d17e142783f233a.png" group-title="United States",AMC Thrillers
 https://amc-rushbyamc-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-690549d77a3fc35d95153b9e-us" tvg-id="690549d77a3fc35d95153b9e" tvg-name="America's Funniest Home Videos: Holiday Edition" tvg-logo="https://provider-static.plex.tv/epg/cms/production/50b23a80-df7b-4181-96f0-58c3a9406fa0/PLEX__LOGO_HOLIDAYEDITION_1500X1000_-_Ariana_Levi.png" group-title="United States",America's Funniest Home Videos: Holiday Edition
+https://linear-1208.frequency.stream/mt/plex/1208/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6467891c73e5e029428f0e16-us" tvg-id="6467891c73e5e029428f0e16" tvg-name="American Crimes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5b694d82-7b61-49a2-a28e-95b07d8105ac/american-crimes-fclogo-White.png" group-title="United States",American Crimes
 https://ch238-plex-xumoent.fast.vsnt.net/live/master_1.m3u8
 #EXTINF:-1 channel-id="plex-6876f9be20555588ef322221-us" tvg-id="6876f9be20555588ef322221" tvg-name="American Gladiators by MGM" tvg-logo="https://provider-static.plex.tv/epg/cms/production/18f1bacd-6b37-4f59-acbf-f2ec32680589/AmericanGladiators_logo_dark_-_Carl_HoffelderRDX.png" group-title="United States",American Gladiators by MGM
 https://linear-1106.frequency.stream/mt/plex/1106/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6ae284312db2c23c6e881095-us" tvg-id="6ae284312db2c23c6e881095" tvg-name="American Pickers Plus by History" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acd1c3b4-3aed-4137-8820-8dcd4f8da8bd/American_Pickers_Plus_channel_logo_4c_1500x1000.png" group-title="United States",American Pickers Plus by History
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6ae284312db2c23c6e881095.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
-#EXTINF:-1 channel-id="plex-690549d77a3fc35d95153b9e-us" tvg-id="690549d77a3fc35d95153b9e" tvg-name="America’s Funniest Home Videos" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7f49eb97-4926-4302-8710-0b4e64f7560b/Americas_Funniest_Home_Video_AFHV_LogoA_Color_1500x1000.png" group-title="United States",America’s Funniest Home Videos
-https://linear-1208.frequency.stream/mt/plex/1208/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-68161fa001a9a5584ff27e96-us" tvg-id="68161fa001a9a5584ff27e96" tvg-name="Ancient Aliens" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2fe1556a-c271-46cb-927f-935263f2491c/AncientAliensGM_channel_logo_WHite_RDX.png" group-title="United States",Ancient Aliens
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68161fa001a9a5584ff27e96.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-68a795469c93a153bd8cba4d-us" tvg-id="68a795469c93a153bd8cba4d" tvg-name="Andromeda" tvg-logo="https://provider-static.plex.tv/epg/cms/production/865f5289-9e4e-4926-821f-8d7ba6c60068/Andromeda_Logo_1500x1000_DarkBG_-_Chris_Connors_WHT.png" group-title="United States",Andromeda
@@ -285,7 +285,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-648095ad190e
 https://amg17292-amg17292c1-plex-us-7716.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-us" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="United States",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-us" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="United States",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-us" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="United States",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-us" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="United States",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -1573,7 +1573,7 @@ https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi
 https://amg17292-amg17292c1-plex-us-7716.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-ca" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Canada",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-ca" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Canada",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-ca" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Canada",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-ca" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Canada",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -2467,7 +2467,7 @@ https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad26b965374a1e72d13462a.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-gb" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="GB",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-gb" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="GB",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-gb" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="GB",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-gb" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="GB",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -3187,7 +3187,7 @@ https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66ce3cf45906
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad26abd5374a1e72d134628.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-au" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Australia",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-au" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Australia",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-au" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Australia",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-au" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Australia",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -3765,7 +3765,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad270f45374
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66ce3cf459062698a13c39df.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-nz" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="New Zealand",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-nz" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="New Zealand",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-nz" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="New Zealand",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-nz" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="New Zealand",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -4325,7 +4325,7 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-6ab3fab35364
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-mx" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Mexico",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-mx" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Mexico",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-mx" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Mexico",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-mx" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Mexico",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -4875,7 +4875,7 @@ https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-plexinternational/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-es" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Spain",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-es" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Spain",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-es" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Spain",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-es" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Spain",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -5397,7 +5397,7 @@ https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6ab2a4694d0a
 https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-plexinternational/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-fr" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="FR",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-fr" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="FR",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-fr" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="FR",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-fr" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="FR",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -5871,7 +5871,7 @@ https://epg.provider.plex.tv/library/parts/635177ecff6cd5445d7f9b0b-6ad262c45374
 https://amg00376-magellan-amg00376c14-plex-international-1693.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-plexinternational/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-de" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Germany",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-de" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Germany",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-de" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Germany",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-de" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Germany",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -5983,10 +5983,10 @@ https://linear-914.frequency.stream/mt/plex/914/hls/master/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/635177ecff6cd5445d7f9b0b-666e1820ce73ed6023b55a11.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-64a355697d24564fba37bab8-de" tvg-id="64a355697d24564fba37bab8" tvg-name="Ideas En 5 Minutos" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png" group-title="Germany",Ideas En 5 Minutos
 https://amg02051-soulpublishing-amg02051c3-plex-us-694.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-plexus/playlist.m3u8
-#EXTINF:-1 channel-id="plex-6674c3c0a9c715b93ca6ca94-de" tvg-id="6674c3c0a9c715b93ca6ca94" tvg-name="INFAST" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4666b637-4f08-4851-810f-1c6c455ec5f6/INFAST_logo_dark_-_brittany_benton.png" group-title="Germany",INFAST
-https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-69011e71d320237a5a2d9f63-de" tvg-id="69011e71d320237a5a2d9f63" tvg-name="INTER 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/57fe10fd-e61b-4796-9afa-1cb853548709/channel_logo_dark.png_-_Ingrid_Barresi.png" group-title="Germany",INTER 24/7
 https://amg27604-amg27604c1-amgplt0021.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0021/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6674c3c0a9c715b93ca6ca94-de" tvg-id="6674c3c0a9c715b93ca6ca94" tvg-name="IRONBOAR TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/088c1606-a936-4e67-a234-b5d8d1eef17c/IRONBOAR_Logo_Portrait_ColorRDX.png" group-title="Germany",IRONBOAR TV
+https://amg00861-amg00861c19-plex-us-3797.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-lifestylehdde-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-688d3402a6fe30698ab42007-de" tvg-id="688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="Germany",ITV Deportes
 https://amg01602-amg01602c3-plex-us-9222.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-itvdeportes-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6ad261db5374a1e72d134622-de" tvg-id="6ad261db5374a1e72d134622" tvg-name="JAIL" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5dc3875f-b112-48a3-a39c-4a62fa5bd485/Jail_channel_logo_4c_1500x1000RDX.png" group-title="Germany",JAIL
@@ -6401,7 +6401,7 @@ https://epg.provider.plex.tv/library/parts/646546f35db8ada4c8edd7e5-6ab3fb245364
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-br" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Brazil",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-br" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Brazil",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-br" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Brazil",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-br" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Brazil",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -6885,7 +6885,7 @@ https://d35p4ep9ync6qx.cloudfront.net/e0e11c8b0d26e2cad3dc57cd62e148c2/master.m3
 https://epg.provider.plex.tv/library/parts/698f7631338300003d436270-6ab194ebe7969627826876b0.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-in" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="India",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-in" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="India",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-in" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="India",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-in" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="India",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -7269,7 +7269,7 @@ https://d35p4ep9ync6qx.cloudfront.net/e0e11c8b0d26e2cad3dc57cd62e148c2/master.m3
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab184dbe796962782687694.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-jp" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Japan",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-jp" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Japan",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-jp" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Japan",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-jp" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Japan",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -7623,7 +7623,7 @@ https://d35p4ep9ync6qx.cloudfront.net/e0e11c8b0d26e2cad3dc57cd62e148c2/master.m3
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab190a9e7969627826876a4.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-kr" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="South Korea",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-kr" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="South Korea",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-kr" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="South Korea",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-kr" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="South Korea",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -7997,7 +7997,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab18d62e796
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad280025374a1e72d13463d.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-se" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Sweden",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-se" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Sweden",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-se" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Sweden",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-se" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Sweden",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -8483,7 +8483,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab18ea5e796
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad2706d5374a1e72d134632.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-nl" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Netherlands",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-nl" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Netherlands",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-nl" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Netherlands",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-nl" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Netherlands",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -8859,12 +8859,12 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-688d350d8cea
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-688d36ff324d7b6bc1161d83.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69271b367faaeed71b910ac0-nl" tvg-id="69271b367faaeed71b910ac0" tvg-name="XITE Hits" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eccbb184-e446-4bf5-9c73-4fe2a5ea5a6a/xitehits_logo_light_-_Arlette_FiranRDX_WHITE.png" group-title="Netherlands",XITE Hits
 https://amg01243-amg01243c31-plex-netherland-10298.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-688d35f9324d7b6bc1161d81-nl" tvg-id="688d35f9324d7b6bc1161d81" tvg-name="XITE Kerst" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a20ef8e8-691f-4da5-a8bf-062501ff7511/PLEX_XITE_KERST_White_Transparent_1500x1000_-_Arlette_FiranRDX.png" group-title="Netherlands",XITE Kerst
+https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-688d35f9324d7b6bc1161d81.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-688d37d7324d7b6bc1161d85-nl" tvg-id="688d37d7324d7b6bc1161d85" tvg-name="XITE Lekker Hollands" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5dc7de1-3d17-4607-894f-3593817fae2d/xitelekkerhollands_logo_light_-_Arlette_FiraRDXn.png" group-title="Netherlands",XITE Lekker Hollands
 https://amg01243-xite-amg01243c28-plex-us-8879.playouts.now.amagi.tv/playlist/amg01243-xitenetworksinternationalfast-xitelekkerhollands-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-688d3a75324d7b6bc1161d87-nl" tvg-id="688d3a75324d7b6bc1161d87" tvg-name="XITE R&B Classic Jams" tvg-logo="https://provider-static.plex.tv/epg/cms/production/95b423f5-af0d-443d-89dd-6bbf54f245d3/xiterbclassicjams_logo_light_-_Arlette_FiranRDX.png" group-title="Netherlands",XITE R&B Classic Jams
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-688d3a75324d7b6bc1161d87.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
-#EXTINF:-1 channel-id="plex-688d35f9324d7b6bc1161d81-nl" tvg-id="688d35f9324d7b6bc1161d81" tvg-name="XITE Ultimate Throwback" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfa33df7-2ed4-4cdb-b375-c40bdfbe3880/xiteultimatethrowback_logo_light_-_Arlette_FiranRDX.png" group-title="Netherlands",XITE Ultimate Throwback
-https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-688d35f9324d7b6bc1161d81.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69271d189a72be80552c059f-nl" tvg-id="69271d189a72be80552c059f" tvg-name="XITE Van Eigen Bodem" tvg-logo="https://provider-static.plex.tv/epg/cms/production/388ab3a5-2b58-4e4e-9766-c6ef748c1442/xitevaneigenbodem_logo_light_-_Arlette_FiranRDX_WHITE.png" group-title="Netherlands",XITE Van Eigen Bodem
 https://amg01243-amg01243c27-plex-netherland-10296.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-62ee72cc271f393d2d9f7098-nl" tvg-id="62ee72cc271f393d2d9f7098" tvg-name="Y2K" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ca8ce15a-6f58-4602-9d8c-d66bb894d7a2/Y2K.png" group-title="Netherlands",Y2K
@@ -8955,7 +8955,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab18fcbe796
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad27eaa5374a1e72d134639.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-no" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Norway",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-no" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Norway",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-no" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Norway",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-no" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Norway",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -9449,7 +9449,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab18cd3e796
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad280e75374a1e72d134641.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-fi" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Finland",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-fi" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Finland",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-fi" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Finland",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-fi" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Finland",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -9943,7 +9943,7 @@ https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ab18e32e796
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6ad27f715374a1e72d13463b.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-dk" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Denmark",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-dk" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Denmark",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-dk" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Denmark",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-dk" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Denmark",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -10427,7 +10427,7 @@ https://aym-cbtv.otteravision.com/aym/cbtv/cbtv_720p_high.m3u8
 https://d35p4ep9ync6qx.cloudfront.net/e0e11c8b0d26e2cad3dc57cd62e148c2/master.m3u8
 #EXTINF:-1 channel-id="plex-6365779dde08f8eec6c3f21f-is" tvg-id="6365779dde08f8eec6c3f21f" tvg-name="CraftsyTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7887d400-2355-41eb-9e9f-3ea13b3f949c/Craftsy_logo_color.png" group-title="Iceland",CraftsyTV
 https://linear-492.frequency.stream/mt/plex/492/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-is" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png" group-title="Iceland",Creator Television
+#EXTINF:-1 channel-id="plex-67884bd6d37f2fd48d6220db-is" tvg-id="67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png" group-title="Iceland",Creator TV
 https://amg16070-sabiotv-amg16070c1-plex-us-6144.playouts.now.amagi.tv/playlist/amg16070-sabiotv-creatortelevision-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65e0c8c6d899afe817b9d224-is" tvg-id="65e0c8c6d899afe817b9d224" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Iceland",Cricket Gold
 https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8

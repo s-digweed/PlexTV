@@ -1,4 +1,4 @@
-Plex VPN-free direct links  (2026-11-30 13:31 UTC)
+Plex VPN-free direct links  (2026-11-30 22:46 UTC)
 Channels checked: 1420   VPN-free: 888   Still Plex link (VPN needed): 532
 
   direct (cached)              888
@@ -9,20 +9,20 @@ Channels checked: 1420   VPN-free: 888   Still Plex link (VPN needed): 532
   plex-500                     3
   geo-blocked-host             1
   plex-400                     1
-  plex-504                     1
   variant-401                  1
+  plex-504                     1
 
 Non-Amagi video hosts (candidates for future support):
-  live-content-cf.xumo.com                                     96
-  live-content.cdn.xumo.com                                    44
-  hls-beacons-us.xumo.com                                      18
-  hls-beacons-eu.xumo.com                                      13
-  cfvod.kaltura.com                                            6
+  live-content-cf.xumo.com                                     109
+  live-content.cdn.xumo.com                                    51
+  cfvod.kaltura.com                                            7
+  hls-beacons-eu.xumo.com                                      6
+  hls-beacons-us.xumo.com                                      5
   cdn.pegasus.funkechannels.de                                 5
-  ov-static.otteravision.com                                   2
+  o300801-mp-lura-live.akamaized.net                           2
   content.galxy.tv                                             2
-  67923b26.wurl.com                                            1
   9e2698fd.wurl.com                                            1
+  67923b26.wurl.com                                            1
   ca888b2b.wurl.com                                            1
   fa942f77.wurl.com                                            1
   a25cabe4.wurl.com                                            1
@@ -35,69 +35,69 @@ Non-Amagi video hosts (candidates for future support):
   fc68c857.wurl.com                                            1
   22c2efa2.wurl.com                                            1
   a3c67275.wurl.com                                            1
-  dce88dcc.wurl.com                                            1
   f288da96.wurl.com                                            1
+  dce88dcc.wurl.com                                            1
   fdf989f5.wurl.com                                            1
-  news20e7hhcb.airspace-cdn.cbsivideo.com                      1
   2255b2ae.wurl.com                                            1
+  news20e7hhcb.airspace-cdn.cbsivideo.com                      1
   losandd87138.airspace-cdn.cbsivideo.com                      1
   be3ec8e4.wurl.com                                            1
+  9f9bb6fa.wurl.com                                            1
   da2884db.wurl.com                                            1
   da47cba8.wurl.com                                            1
-  9f9bb6fa.wurl.com                                            1
   55d28294.wurl.com                                            1
-  o300801-mp-lura-live.fsy.nfl.com                             1
-  ed6ec5d8.wurl.com                                            1
   786f64b9.wurl.com                                            1
+  ed6ec5d8.wurl.com                                            1
   3846d2d6.wurl.com                                            1
   3e9247fa.wurl.com                                            1
   9f7ff994.wurl.com                                            1
+  c8358772.wurl.com                                            1
   7d86e29e.wurl.com                                            1
 
 Example segment URLs (for working out new patterns):
   [live-content-cf.xumo.com]
-    Wu Tang Collection: https://live-content-cf.xumo.com/2185/content/XM03E1OGE2OF24/22598639/0_589.ts
-    Fifth Gear (UK): https://live-content-cf.xumo.com/3867/content/XM03HRV31FG8CU/24445461/4_128.ts
-    FilmRise Películas Gratis: https://live-content-cf.xumo.com/260/content/XM0FJCY19M3YJ9/24298786/0_122.ts
+    Wu Tang Collection: https://live-content-cf.xumo.com/2185/content/XM0IXA6G4TT3ZP/22963835/0_863.ts
+    Fifth Gear (UK): https://live-content-cf.xumo.com/3867/content/XM0U2VUMQHMBSI/25764716/0_430.ts
+    FilmRise Películas Gratis: https://live-content-cf.xumo.com/260/content/XM01NAN8EEPM1A/27375688/0_669.ts
   [amagi-guess-failed]
-    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/2c187cec-ec42-11f1-8b4b-6242a3afd57f/426x240_511680?bcn=1&ca=0&cid=JS-1793_JERRY_112299_Final_N2&dur=6.006000&media_type=C&redirect_url=htt  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/5010d0b2-ec42-11f1-9ae4-7a81673796c0/426x240_511680?bcn=1&ca=0&cid=MA-20133_JudgeMathis_Yr20_Ep20133_2997df_1080i_2ch_final_JN&dur=6.006000  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Nosey Escándalos: https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n2/beacon/amg00514-amg00514c13-amgplt0020/55b158af-ec42-11f1-914e-36c44c70f0bd/1920x1080_4870800?bcn=1&ca=0&cid=LI-0127_LOS_INFORMANTES_EP_340_WALLACH_final_6BAED3&dur=6.006000&me  || tried: 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c13-amgplt0020/playlist.m3u8 ; 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/baf50201-ed0e-11f1-a217-260758064cbe/426x240_511680?bcn=1&ca=0&cid=JS-1786_JERRY_111302_Final_N2&dur=5.972633&media_type=M&redirect_url=htt  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/bc10c1b6-ed0e-11f1-b6be-5a8919d07d2a/426x240_511680?bcn=1&ca=0&cid=MA-21123_JudgeMathisEp21123_final_JN&dur=6.006000&media_type=C&redirect_  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Nosey Escándalos: https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n2/beacon/amg00514-amg00514c13-amgplt0020/e4178b96-ed0e-11f1-b4d5-ce3d29789032/1920x1080_4870800?bcn=1&ca=0&cid=LI-0113_LOS_INFORMANTES_EP_326_WALLACH_final_3D909F&dur=6.006000&me  || tried: 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c13-amgplt0020/playlist.m3u8 ; 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
   [live-content.cdn.xumo.com]
-    Beyblade: https://live-content.cdn.xumo.com/2071/content/XM0QQ5DA8MLBAQ/24097379/0_146.ts
-    Beyond Belief: https://live-content.cdn.xumo.com/2070/content/XM0OD56FEI7XBM/23308105/0_399.ts
-    Highway to Heaven: https://live-content.cdn.xumo.com/2070/content/XM0RES6I8O0SEF/23976252/0_125.ts
-  [hls-beacons-us.xumo.com]
-    Dick Van Dyke: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F260%2Fcontent%2FXM088Z41PJZVE9%2F23427193%2F0_148.ts&aid=XM088Z41PJZVE9&eventType=ASSET&cid=88889306&did=19618a58832f4833&playId=1795990137147&eventSubType=playInterval&pid=260
-    FilmRise Series Gratis: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F2648%2Fcontent%2FXM0AOFJ3UEB30W%2F23375151%2F0_191.ts&aid=XM0AOFJ3UEB30W&eventType=ASSET&cid=88889310&did=19618a58832f4833&playId=1795990223742&eventSubType=playInterval&pid=2648
-    Dr. G: Medical Examiner: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F260%2Fcontent%2FXM0D06K1BC0PN2%2F22853908%2F0_039.ts&aid=XM0D06K1BC0PN2&eventType=ASSET&cid=88889307&did=19618a58832f4833&playId=1795990134000&eventSubType=playInterval&pid=260
-  [hls-beacons-eu.xumo.com]
-    Iron Chef: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2071%2Fcontent%2FXM0841T1PZHUM1%2F23573030%2F0_275.ts&aid=XM0841T1PZHUM1&eventType=ASSET&cid=88889352&did=19618a58832f4833&playId=1795990546542&eventSubType=playInterval&pid=2071
-    FilmRise Sci-Fi: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2778%2Fcontent%2FXM0SKNHV9HHSKB%2F23277053%2F4_277.ts&aid=XM0SKNHV9HHSKB&eventType=ASSET&cid=88889340&did=19618a58832f4833&playId=1795990668079&eventSubType=playInterval&pid=2778
-    FilmRise Free Series: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2837%2Fcontent%2FXM06I7G2XTCLKI%2F27232253%2F0_133.ts&aid=XM06I7G2XTCLKI&eventType=ASSET&cid=88889339&did=19618a58832f4833&playId=1795990522283&eventSubType=playInterval&pid=2837
+    Beyblade: https://live-content.cdn.xumo.com/2071/content/XM0QF29QYNW5LH/24097262/4_174.ts
+    Beyond Belief: https://live-content.cdn.xumo.com/2070/content/XM04CJL350OLY5/23037636/0_247.ts
+    Highway to Heaven: https://live-content.cdn.xumo.com/2070/content/XM0H40MGKKVFBP/24070397/0_295.ts
   [cfvod.kaltura.com]
-    KidsFlix: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_pppfzgvw/v/1/pv/1/ev/11/flavorId/1_p0f9j6n5/name/a.mp4/index.m3u8/clipFrom/960000/clipTo/1440000/seg-61-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfcHBwZnpndncvdi8xL3B2LzEvZXYvMTEvZmxhdm9ySWQvMV9wMGY5ajZuNS9uYW
-    SKWAD: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_xa0n7sbf/v/1/pv/1/ev/7/flavorId/1_5sc2i8m8/name/a.mp4/index.m3u8/seg-163-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfeGEwbjdzYmYvdi8xL3B2LzEvZXYvNy9mbGF2b3JJZC8xXzVzYzJpOG04L25hbWUvYS5tcDQvaW5kZXgubTN1OC8qIiwiQ
-    SKWAD: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/0_xarqijrk/v/2/pv/1/ev/18/flavorId/1_3ohqc9j5/name/a.mp4/index.m3u8/clipFrom/529000/clipTo/1068000/seg-34-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzBfeGFycWlqcmsvdi8yL3B2LzEvZXYvMTgvZmxhdm9ySWQvMV8zb2hxYzlqNS9uYW
+    KidsFlix: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_pppfzgvw/v/1/pv/1/ev/11/flavorId/1_p0f9j6n5/name/a.mp4/index.m3u8/clipFrom/2400000/clipTo/2880000/seg-5-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfcHBwZnpndncvdi8xL3B2LzEvZXYvMTEvZmxhdm9ySWQvMV9wMGY5ajZuNS9uYW
+    SKWAD: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_i4zlzgwp/v/1/pv/1/ev/7/flavorId/1_5rr0twgc/name/a.mp4/index.m3u8/seg-106-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfaTR6bHpnd3Avdi8xL3B2LzEvZXYvNy9mbGF2b3JJZC8xXzVycjB0d2djL25hbWUvYS5tcDQvaW5kZXgubTN1OC8qIiwiQ
+    SKWAD: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/0_q37rimu1/v/1/pv/1/ev/1/flavorId/1_ynq0ijm4/name/a.mp4/index.m3u8/seg-15-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzBfcTM3cmltdTEvdi8xL3B2LzEvZXYvMS9mbGF2b3JJZC8xX3lucTBpam00L25hbWUvYS5tcDQvaW5kZXgubTN1OC8qIiwiQ2
+  [hls-beacons-eu.xumo.com]
+    FilmRise Binge Watch: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2070%2Fcontent%2FXM0Y6P1BA1G4OB%2F25245936%2F0_248.ts&aid=XM0Y6P1BA1G4OB&eventType=ASSET&cid=88889335&did=19618a58832f4833&playId=1796078548600&eventSubType=playInterval&pid=2070
+    FilmRise Anime: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2070%2Fcontent%2FXM0PCVL4RCWKXS%2F24070016%2F0_216.ts&aid=XM0PCVL4RCWKXS&eventType=ASSET&cid=88889333&did=19618a58832f4833&playId=1796078230461&eventSubType=playEnded&pid=2070
+    Todo Crimen: https://hls-beacons-eu.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content.cdn.xumo.com%2F2192%2Fcontent%2FXM0MMEPHIZBYRV%2F29409870%2F0_463.ts&aid=XM0MMEPHIZBYRV&eventType=ASSET&cid=88889406&did=19618a58832f4833&playId=1796078460026&eventSubType=playInterval&pid=2192
   [cdn.pegasus.funkechannels.de]
-    Schlosshotel Orth: https://cdn.pegasus.funkechannels.de/01a0aad2-70a3-70d5-910f-8a093f978cde/hls/720p/segment_00298.ts?sessionId=cc79acec-2b1e-4902-a48c-8e9d61d80ed2&platformChannelId=01a0675c-cf67-720a-9222-b794f9a31ac3&channelId=01a06682-2d89-786d-ae9d-d003a6a14f48&c  || tried 404x12,vodx1
-    Vier Frauen und ein Todesfall: https://cdn.pegasus.funkechannels.de/01a0a5ca-1ad8-73fb-803d-692b6b0c8519/hls/720p/segment_00176.ts?sessionId=3830c42c-549f-4dc7-8bd8-cca2f86fed69&platformChannelId=01a0675d-a628-79e6-ad2b-288252e337ca&channelId=01a0669d-d2b5-7d50-8705-9418f5c9ae0e&c  || tried 404x12,vodx1
-    Abschnitt 40 / GSG 9: https://cdn.pegasus.funkechannels.de/01a1102b-cf15-7258-b93c-bfd25bf07d5d/hls/720p/segment_00281.ts?sessionId=044ef0ed-a5ac-4695-83ff-09aea805e87a&platformChannelId=01a0591c-0141-7089-b119-dca917e180ac&channelId=01a0488d-9b8e-7428-a139-353f84540274&c  || tried 404x12,vodx1
+    Schlosshotel Orth: https://cdn.pegasus.funkechannels.de/01a0aad2-6e53-720b-8fa7-bf48851615c5/hls/720p/segment_00166.ts?sessionId=220244ab-ff1c-4779-9fe3-ff1471a90bf4&platformChannelId=01a0675c-cf67-720a-9222-b794f9a31ac3&channelId=01a06682-2d89-786d-ae9d-d003a6a14f48&c  || tried 404x12,vodx1
+    Vier Frauen und ein Todesfall: https://cdn.pegasus.funkechannels.de/01a0a5ca-1a22-7e47-9830-1e7d985d44b3/hls/720p/segment_00463.ts?sessionId=a6e5ae87-a2a2-46c9-93f8-19324fd74c5f&platformChannelId=01a0675d-a628-79e6-ad2b-288252e337ca&channelId=01a0669d-d2b5-7d50-8705-9418f5c9ae0e&c  || tried 404x12,vodx1
+    Abschnitt 40 / GSG 9: https://cdn.pegasus.funkechannels.de/01a0a5ca-a91d-71e2-8af6-c39df1e78bd2/hls/720p/segment_00290.ts?sessionId=e8ac7115-acc9-4a7a-91ba-a9dcf388d86e&platformChannelId=01a0591c-0141-7089-b119-dca917e180ac&channelId=01a0488d-9b8e-7428-a139-353f84540274&c  || tried 404x12,vodx1
+  [hls-beacons-us.xumo.com]
+    FilmRise True Crime: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F260%2Fcontent%2FXM0V8QBBOUO5EK%2F23236414%2F0_200.ts&aid=XM0V8QBBOUO5EK&eventType=ASSET&cid=88889316&did=19618a58832f4833&playId=1796077992678&eventSubType=playInterval&pid=260
+    The Doctor Blake Mysteries: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F260%2Fcontent%2FXM0EUR1455TCY6%2F26357668%2F0_271.ts&aid=XM0EUR1455TCY6&eventType=ASSET&cid=88889417&did=19618a58832f4833&playId=1796077997076&eventSubType=playInterval&pid=260
+    Crime e Investigação: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F1868%2Fcontent%2FXM0I660J2MA33N%2F21873625%2F0_665.ts&aid=XM0I660J2MA33N&eventType=ASSET&cid=88889430&did=0cd709930e754fdf&playId=1796078377000&eventSubType=playInterval&pid=1868
   [content.galxy.tv]
-    Dungeon TV: https://content.galxy.tv/03f05a389ff1455786830664508dd47d/a/D00000231.ts
-    Watch it Kid: https://content.galxy.tv/c616131891bf460e9626f04a313a77ef/a/D00000105.ts
-  [ov-static.otteravision.com]
-    Camp Spoopy: https://ov-static.otteravision.com/scte_v3/tg/278881/tg_ad_slate_278881_480/00000/tg_ad_slate_278881_480_00013.ts  || tried 403x15,vodx1
-    Tock Tock Movies: https://ov-static.otteravision.com/scte_v3/lrz/22/lrz_ad_slate_22_720_low/00000/lrz_ad_slate_22_720_low_00012.ts  || tried 403x15,vodx1
+    Dungeon TV: https://content.galxy.tv/fcfbb437843549628a607011faae8843/a/D00000040.ts
+    Watch it Kid: https://content.galxy.tv/81e6694776a246aba1a0336349f64d4a/a/D00000087.ts
+  [o300801-mp-lura-live.akamaized.net]
+    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/aV6qRMoj01gysw3sKomhM3VvbLkpEAG2/nfldigital1_plex/4628k/1MDiWoskS3v/179872/segment_179872916.ts?hdntl=exp=1796081735~acl=/*~hmac=d05003f3e29adad680617efca66c7b7e9f1329de1a17892dee66820b7ff1af1  || tried 404x16
+    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/OXv89aVdX9DrsQVs6m8fE8kX0lmZB351/dc1_intl_main_plex_intl/3128k/7TPAGYjNl7q/179884/segment_179884173.ts?hdntl=exp=1796081942~acl=/*~hmac=10c9ad5b35acb1a8ded8d403b16a51c5d923fab3c24ab2ba4dfd3a85  || tried 404x16
   [22472f78.wurl.com]
-    The Pet Collective: https://22472f78.wurl.com/dist/wurl/174/hls/master/playlist_1280x720_221355__150054.ts  || tried 403x16
+    The Pet Collective: https://22472f78.wurl.com/dist/wurl/174/hls/master/playlist_1280x720_223811__165236.ts  || tried 403x16
   [224a4259.wurl.com]
-    Carwow: https://224a4259.wurl.com/ppc-ae_networks_carwow_1-EST-wfo-0-bd947729/playlist_512k_20261129T221727_687756.ts  || tried 403x5
+    Carwow: https://224a4259.wurl.com/ppc-ae_networks_carwow_1-EST-wfo-0-bd947729/playlist_512k_20261130T224143_702537.ts  || tried 403x5
   [2255b2ae.wurl.com]
-    BBC News (North America): https://2255b2ae.wurl.com/playlist_192k_6129121.ts  || tried 403x1
+    BBC News (North America): https://2255b2ae.wurl.com/playlist_192k_6143901.ts  || tried 403x1
   [22c2efa2.wurl.com]
-    A&E Alaska State Troopers: https://22c2efa2.wurl.com/ppc-ae_networks_alaskastatetroopers_1-EST-wfo-0-54574c66/playlist_512k_20261129T221148_689671.ts  || tried 403x5
+    A&E Alaska State Troopers: https://22c2efa2.wurl.com/ppc-ae_networks_alaskastatetroopers_1-EST-wfo-0-54574c66/playlist_512k_20261130T223610_704490.ts  || tried 403x5
   [22fcfa2f.wurl.com]
-    UnXplained Zone: https://22fcfa2f.wurl.com/ppc-aenetworks_unxplainedzone_1-EST-wfo-1-f1f31c54/playlist_192k_20261129T221359_689851.ts  || tried 403x5
+    UnXplained Zone: https://22fcfa2f.wurl.com/ppc-aenetworks_unxplainedzone_1-EST-wfo-1-f1f31c54/playlist_192k_20261130T223821_704663.ts  || tried 403x5
   [23bf348e.wurl.com]
     Pawn Stars Plus by History: https://23bf348e.wurl.com/ppc-ae_networks_pawnstarsbyhistory_1-EST-wfo-0-8515ff56/playlist_512k_20261130T083634_1159971.ts  || tried 403x5
