@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T22:37:00.523744+00:00",
+  "generated": "2026-12-01T05:54:27.024188+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -2259,19 +2259,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/d6825374-e7ca-4fc3-8714-ba6752a8b286/DPWorldTour_1500x1000_for_dark_bgd_-_Eddie_Hunter-Higgins.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-67858517d3749c9bdd4d2ecf.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "6a1610bebdf296985fd95603-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -11015,19 +11002,6 @@
         ],
         "region": "ca"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "647f8d22a2fc3fadb4721685-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "ca"
-      },
       "646c0dfbfb58444e4e1e262d": {
         "id": "647f8d22a2fc3fadb4721685-646c0dfbfb58444e4e1e262d",
         "slug": "pac-12-insider",
@@ -16568,19 +16542,6 @@
         ],
         "region": "gb"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "64305451fc3be5947773c339-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "gb"
-      },
       "68b9f334fc12601028c5651e": {
         "id": "64305451fc3be5947773c339-68b9f334fc12601028c5651e",
         "slug": "world-billiards-tv",
@@ -20938,19 +20899,6 @@
         ],
         "region": "au"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "697140a85d851f5e69414688-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "au"
-      },
       "5fd115bdb7ef8d002dcf1820": {
         "id": "697140a85d851f5e69414688-5fd115bdb7ef8d002dcf1820",
         "slug": "hard-knocks",
@@ -24601,19 +24549,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-644b13a3a1c0a5b2024c8403.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nz"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -28781,19 +28716,6 @@
         ],
         "region": "mx"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "608049aefa2b8ae93c2c3a63-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "mx"
-      },
       "652875586425fdb1f32d2169": {
         "id": "608049aefa2b8ae93c2c3a63-652875586425fdb1f32d2169",
         "slug": "world-surf-league-24-7",
@@ -32436,19 +32358,6 @@
         ],
         "region": "es"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "643054b1fc3be59477853717-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/643054b1fc3be59477853717-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "es"
-      },
       "630fa9e577ec3866def38fa2": {
         "id": "643054b1fc3be59477853717-630fa9e577ec3866def38fa2",
         "slug": "womens-sports-network",
@@ -35683,19 +35592,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/0f365a9e-9802-422b-b715-f394a2e411fb/AFNFootballWHITEChannel_Logo_-_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-67c247c345ae99120c071586.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fr"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "6430aa45fc3be5947780904e-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/6430aa45fc3be5947780904e-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -38992,19 +38888,6 @@
         ],
         "region": "de"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "635177ecff6cd5445d7f9b0b-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "de"
-      },
       "63ec0b739866d8d2120ac759": {
         "id": "635177ecff6cd5445d7f9b0b-63ec0b739866d8d2120ac759",
         "slug": "pickletv",
@@ -42257,19 +42140,6 @@
         ],
         "region": "br"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "646546f35db8ada4c8edd7e5-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "br"
-      },
       "605a309dc5acdc002c7a20aa": {
         "id": "646546f35db8ada4c8edd7e5-605a309dc5acdc002c7a20aa",
         "slug": "for-the-fans",
@@ -44937,19 +44807,6 @@
         ],
         "region": "in"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "698f7631338300003d436270-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/698f7631338300003d436270-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "in"
-      },
       "5fd115bdb7ef8d002dcf1820": {
         "id": "698f7631338300003d436270-5fd115bdb7ef8d002dcf1820",
         "slug": "hard-knocks",
@@ -47305,19 +47162,6 @@
         ],
         "region": "jp"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "jp"
-      },
       "63ec0b739866d8d2120ac759": {
         "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
         "slug": "pickletv",
@@ -49616,19 +49460,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-644b13a3a1c0a5b2024c8403.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "kr"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -52166,19 +51997,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-644b13a3a1c0a5b2024c8403.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "se"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -55306,19 +55124,6 @@
         ],
         "region": "nl"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nl"
-      },
       "63ec0b739866d8d2120ac759": {
         "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
         "slug": "pickletv",
@@ -58397,19 +58202,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-644b13a3a1c0a5b2024c8403.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "no"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
@@ -61641,19 +61433,6 @@
         ],
         "region": "fi"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fi"
-      },
       "63ec0b739866d8d2120ac759": {
         "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
         "slug": "pickletv",
@@ -64828,19 +64607,6 @@
         ],
         "region": "dk"
       },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "dk"
-      },
       "63ec0b739866d8d2120ac759": {
         "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
         "slug": "pickletv",
@@ -67906,19 +67672,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/80fb7204-c306-4759-a0d7-c4e829650c22/StrongmanChampionsLeague_Channel-Logo-Light-1500px.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-644b13a3a1c0a5b2024c8403.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "is"
-      },
-      "656fbbd6dbcce28c3a41741b": {
-        "id": "5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b",
-        "slug": "surf-cinema",
-        "gridKey": "656fbbd6dbcce28c3a41741b",
-        "name": "Surf Cinema",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-656fbbd6dbcce28c3a41741b.m3u8",
         "genres": [
           "Sports"
         ],
