@@ -1,9 +1,9 @@
-Plex VPN-free direct links  (2026-12-01 16:10 UTC)
-Channels checked: 1419   VPN-free: 886   Still Plex link (VPN needed): 533
+Plex VPN-free direct links  (2026-12-01 20:58 UTC)
+Channels checked: 1419   VPN-free: 884   Still Plex link (VPN needed): 535
 
-  direct (cached)              886
+  direct (cached)              884
   other host                   443
-  amagi-guess-failed           65
+  amagi-guess-failed           67
   plex-404                     12
   plex-403                     5
   plex-504                     3

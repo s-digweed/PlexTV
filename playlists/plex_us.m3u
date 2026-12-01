@@ -1316,7 +1316,7 @@ https://amg00136-wbd-amg00136c9-plex-us-4275.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 channel-id="plex-685f0f5c593aba51f211823b" tvg-id="685f0f5c593aba51f211823b" tvg-name="Wendy Williams" tvg-logo="https://provider-static.plex.tv/epg/cms/production/37b9e1ab-3a6e-4e0e-9979-7eea3a17ace4/WendyWilliams_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="Daytime TV & Games",Wendy Williams
 https://amg00353-amg00353c50-plex-us-8585.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-wendywilliams-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-62316e8eb9d292cb4ad7499f" tvg-id="62316e8eb9d292cb4ad7499f" tvg-name="Western Bound" tvg-logo="https://provider-static.plex.tv/epg/cms/production/82efd8b8-1dcf-4193-9fdd-4c4d1c4bc476/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="Classics",Western Bound
-https://ime-cw.otteravision.com/ime/cw/cw_720p.m3u8
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62316e8eb9d292cb4ad7499f.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-693ebecae2cae3f1bc73ae45" tvg-id="693ebecae2cae3f1bc73ae45" tvg-name="Western Bound Español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f0f82a9b-52a8-48ae-8964-846c15cd22b9/WB_Plex_LogoPackage_1500x1000_Light_LAS_-_Megan_Jones.png" group-title="En Español",Western Bound Español
 https://ime-wbes.otteravision.com/ime/wbes/wbes_720p.m3u8
 #EXTINF:-1 channel-id="plex-660df9e0e7dcb14697880bfb" tvg-id="660df9e0e7dcb14697880bfb" tvg-name="Wild West TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/784c9019-45ca-4a32-a4b2-32dbd060fdd7/WildWestTV_TT_1500x1000STACKED_COLOREDRDX.png" group-title="Classics",Wild West TV

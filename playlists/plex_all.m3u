@@ -1316,7 +1316,7 @@ https://amg00136-wbd-amg00136c9-plex-us-4275.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 channel-id="plex-685f0f5c593aba51f211823b-us" tvg-id="685f0f5c593aba51f211823b" tvg-name="Wendy Williams" tvg-logo="https://provider-static.plex.tv/epg/cms/production/37b9e1ab-3a6e-4e0e-9979-7eea3a17ace4/WendyWilliams_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="United States",Wendy Williams
 https://amg00353-amg00353c50-plex-us-8585.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-wendywilliams-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-62316e8eb9d292cb4ad7499f-us" tvg-id="62316e8eb9d292cb4ad7499f" tvg-name="Western Bound" tvg-logo="https://provider-static.plex.tv/epg/cms/production/82efd8b8-1dcf-4193-9fdd-4c4d1c4bc476/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="United States",Western Bound
-https://ime-cw.otteravision.com/ime/cw/cw_720p.m3u8
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62316e8eb9d292cb4ad7499f.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-693ebecae2cae3f1bc73ae45-us" tvg-id="693ebecae2cae3f1bc73ae45" tvg-name="Western Bound Español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f0f82a9b-52a8-48ae-8964-846c15cd22b9/WB_Plex_LogoPackage_1500x1000_Light_LAS_-_Megan_Jones.png" group-title="United States",Western Bound Español
 https://ime-wbes.otteravision.com/ime/wbes/wbes_720p.m3u8
 #EXTINF:-1 channel-id="plex-660df9e0e7dcb14697880bfb-us" tvg-id="660df9e0e7dcb14697880bfb" tvg-name="Wild West TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/784c9019-45ca-4a32-a4b2-32dbd060fdd7/WildWestTV_TT_1500x1000STACKED_COLOREDRDX.png" group-title="United States",Wild West TV
@@ -2258,7 +2258,7 @@ https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-6ad29dac5374
 #EXTINF:-1 channel-id="plex-66915d35086cb6d46eae12c8-ca" tvg-id="66915d35086cb6d46eae12c8" tvg-name="Weeds & Nurse Jackie" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1b7362dd-d411-4eec-8c39-908896146f79/Weeds_NurseJackie_Logo_1500x1000_DarkBG.png" group-title="Canada",Weeds & Nurse Jackie
 https://amg00353-amg00353c38-plex-us-4262.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-weeds-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-66fd3a76216b603e031725fc-ca" tvg-id="66fd3a76216b603e031725fc" tvg-name="Western Bound" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6a9af29-de3a-4b62-ae0d-29514322a6ae/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="Canada",Western Bound
-https://ime-cbwww.otteravision.com/ime/cbwww/cbwww_720p.m3u8
+https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-66fd3a76216b603e031725fc.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-693ebecae2cae3f1bc73ae45-ca" tvg-id="693ebecae2cae3f1bc73ae45" tvg-name="Western Bound Español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f0f82a9b-52a8-48ae-8964-846c15cd22b9/WB_Plex_LogoPackage_1500x1000_Light_LAS_-_Megan_Jones.png" group-title="Canada",Western Bound Español
 https://ime-wbes.otteravision.com/ime/wbes/wbes_720p.m3u8
 #EXTINF:-1 channel-id="plex-60d4edddb2fdec002c141135-ca" tvg-id="60d4edddb2fdec002c141135" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="Canada",WildEarth
@@ -3038,7 +3038,7 @@ https://amg00735-videosolutionsa-wedomoviesen-plex-p2e8w.amagi.tv/playlist/amg00
 #EXTINF:-1 channel-id="plex-6ad29dac5374a1e72d134647-gb" tvg-id="6ad29dac5374a1e72d134647" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/347380b0-d74b-425a-88ee-ccb54054203e/wedocars_red_white_logo.png" group-title="GB",Wedotv Cars
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6ad29dac5374a1e72d134647.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-66fd3a76216b603e031725fc-gb" tvg-id="66fd3a76216b603e031725fc" tvg-name="Western Bound" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6a9af29-de3a-4b62-ae0d-29514322a6ae/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="GB",Western Bound
-https://ime-cbwww.otteravision.com/ime/cbwww/cbwww_720p.m3u8
+https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-66fd3a76216b603e031725fc.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6920d8b950fe592fd6d5b7d1-gb" tvg-id="6920d8b950fe592fd6d5b7d1" tvg-name="Who Wants to Be a Millionaire" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9da6ae6e-88ae-4272-b077-63bd2903a74a/UK_FAST_Plex_WWTBAM_logo_dark.png" group-title="GB",Who Wants to Be a Millionaire
 https://d183z714yc2z9p.cloudfront.net/playlist.m3u8
 #EXTINF:-1 channel-id="plex-60d4edddb2fdec002c141135-gb" tvg-id="60d4edddb2fdec002c141135" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="GB",WildEarth
@@ -3638,7 +3638,7 @@ https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-5f0ff266d71d
 #EXTINF:-1 channel-id="plex-6ad29dac5374a1e72d134647-au" tvg-id="6ad29dac5374a1e72d134647" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/347380b0-d74b-425a-88ee-ccb54054203e/wedocars_red_white_logo.png" group-title="Australia",Wedotv Cars
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6ad29dac5374a1e72d134647.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-66fd3a76216b603e031725fc-au" tvg-id="66fd3a76216b603e031725fc" tvg-name="Western Bound" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c6a9af29-de3a-4b62-ae0d-29514322a6ae/WesternBound_Plex_channel_logo_light_-_Trish_Boothe.png" group-title="Australia",Western Bound
-https://ime-cbwww.otteravision.com/ime/cbwww/cbwww_720p.m3u8
+https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-66fd3a76216b603e031725fc.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-60d4edddb2fdec002c141135-au" tvg-id="60d4edddb2fdec002c141135" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="Australia",WildEarth
 https://plexaaaaa-wildearth-plex-t4zha.amagi.tv/playlist/plexAAAAA-wildearth-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6515fb621fc969615e69d16e-au" tvg-id="6515fb621fc969615e69d16e" tvg-name="WipeoutXtra" tvg-logo="https://provider-static.plex.tv/epg/cms/production/570e54aa-3cb9-4676-a11e-5aabb2bca2ce/WipeoutXtra_Logo_Light_1500x1000_-_Harry_Marshall.png" group-title="Australia",WipeoutXtra
