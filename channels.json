@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T20:58:19.901440+00:00",
+  "generated": "2026-12-02T13:10:43.141574+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -9317,7 +9317,7 @@
         "slug": "hearties-christmas",
         "gridKey": "657dd21dc7a367074887310a",
         "name": "Hearties Christmas",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b4625ff9-8845-4738-80ea-414b0208182d/Hearties_Xmas_logo_light_-_eva_lonoza.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/465ffe95-6c1d-4aff-9beb-635f1c2e7117/Hearties_Christmas_Logo_2026.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-657dd21dc7a367074887310a.m3u8",
         "genres": [
