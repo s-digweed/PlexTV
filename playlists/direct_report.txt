@@ -1,15 +1,15 @@
-Plex VPN-free direct links  (2026-12-02 15:09 UTC)
-Channels checked: 1419   VPN-free: 884   Still Plex link (VPN needed): 535
+Plex VPN-free direct links  (2026-12-03 02:09 UTC)
+Channels checked: 1412   VPN-free: 881   Still Plex link (VPN needed): 531
 
-  direct (cached)              884
+  direct (cached)              881
   other host                   441
   amagi-guess-failed           67
   plex-404                     12
   plex-403                     5
-  plex-504                     4
-  plex-500                     3
+  plex-500                     2
   geo-blocked-host             1
   plex-400                     1
+  plex-504                     1
   variant-401                  1
 
 Non-Amagi video hosts (candidates for future support):
@@ -101,4 +101,4 @@ Example segment URLs (for working out new patterns):
   [22fcfa2f.wurl.com]
     UnXplained Zone: https://22fcfa2f.wurl.com/ppc-aenetworks_unxplainedzone_1-EST-wfo-1-f1f31c54/playlist_192k_20261202T131222_728101.ts  || tried 403x5
   [23bf348e.wurl.com]
-    Pawn Stars Plus by History: https://23bf348e.wurl.com/ppc-ae_networks_pawnstarsbyhistory_1-EST-wfo-0-8515ff56/playlist_512k_20261201T160545_1179095.ts  || tried 403x5
+    Pawn Stars Plus by History: https://23bf348e.wurl.com/ppc-ae_networks_pawnstarsbyhistory_1-EST-wfo-0-8515ff56/playlist_512k_20261203T020805_1199783.ts  || tried 403x5

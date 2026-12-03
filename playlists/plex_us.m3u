@@ -411,8 +411,6 @@ https://9bb3b39f.wurl.com/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66628d4a8dfc36b8c8a399c4.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-64106a1075be345a863fe0d7" tvg-id="64106a1075be345a863fe0d7" tvg-name="Fifth Gear (UK)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2355a75e-cc71-4f8c-89bb-69587e8e4fc6/5thcd2457359e3d9e7c617b0296c36feb09OG_RDX_Color.png" group-title="Food, Home & Culture",Fifth Gear (UK)
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64106a1075be345a863fe0d7.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
-#EXTINF:-1 channel-id="plex-606605549dbfca002d2ae877" tvg-id="606605549dbfca002d2ae877" tvg-name="Fight Network" tvg-logo="https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png" group-title="Sports",Fight Network
-https://amg00966-amg00966c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00966-amg00966c7-amgplt0020/playlist.m3u8
 #EXTINF:-1 channel-id="plex-66ea0504c24d95b51b7cd189" tvg-id="66ea0504c24d95b51b7cd189" tvg-name="FilmRise Action" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1965c90b-04e6-4124-bfc0-7a6226a8f0ab/FilmRise_Action_1500x1000_Light_Logo.png" group-title="Adrenaline & Sci-Fi",FilmRise Action
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66ea0504c24d95b51b7cd189.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6449369eb3ff17382cae5819" tvg-id="6449369eb3ff17382cae5819" tvg-name="FilmRise Anime" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cff7361f-e0ba-4aeb-9251-9530f4eb1d80/FilmRise_Anime_1500x1000_Light_Logo.png" group-title="Global",FilmRise Anime
@@ -499,8 +497,6 @@ https://amg01074-fueltv-fueltv-us-en-plex-plex-aiv2t.amagi.tv/playlist/amg01074-
 https://amg00436-osg-amg00436c7-plex-us-6716.playouts.now.amagi.tv/playlist/amg00436-ksemotvholdingsfast-gameandfishtv-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5eea605574085f0040ddc782" tvg-id="5eea605574085f0040ddc782" tvg-name="Game Show Central" tvg-logo="https://provider-static.plex.tv/epg/cms/production/690eb5a5-8a79-4f7a-8b6d-7ab2a01dc1d5/game-show-centralRDX.png" group-title="Daytime TV & Games",Game Show Central
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5eea605574085f0040ddc782.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
-#EXTINF:-1 channel-id="plex-64d2bdf1b18b113e0c610113" tvg-id="64d2bdf1b18b113e0c610113" tvg-name="GameTVGO" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8c3aad2c9b28628409cee12512aecb32.png" group-title="Daytime TV & Games",GameTVGO
-https://amg00966-amg00966c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00966-amg00966c5-amgplt0020/playlist.m3u8
 #EXTINF:-1 channel-id="plex-63d6f9b67c3070b6e06e0aad" tvg-id="63d6f9b67c3070b6e06e0aad" tvg-name="Garden with Monty Don" tvg-logo="https://provider-static.plex.tv/epg/cms/production/eb442bf5-7b1e-4451-8846-f37363c2fa77/garden_green_wht.png" group-title="Food, Home & Culture",Garden with Monty Don
 https://all3media-gardening-with-monty-don-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-67db5c68d66f778a752f8203" tvg-id="67db5c68d66f778a752f8203" tvg-name="Gata Salvaje" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6690839-646f-43fc-bd75-b508f908d1ee/Plex_GataSalvaje_750x500_ChannelLogo_Light_RDX.png" group-title="En Español",Gata Salvaje
@@ -543,8 +539,6 @@ https://amogonetworx-grjngo-2-eu.plex.wurl.tv/playlist.m3u8
 https://amogonetworx-grjngo-8-eu.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6a8cb463fc51826f5301a156" tvg-id="6a8cb463fc51826f5301a156" tvg-name="Growing Up Hip Hop" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c3c8801d-fde8-4b88-93a9-206956d39baf/Wetv_GUHH_Yellow_logo.png" group-title="Reality",Growing Up Hip Hop
 https://2b5b5378.wurl.com/playlist.m3u8
-#EXTINF:-1 channel-id="plex-6a8786c4fa0d0293e2681b7c" tvg-id="6a8786c4fa0d0293e2681b7c" tvg-name="GrowthDay Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png" group-title="Daytime TV & Games",GrowthDay Network
-https://linear-1130.frequency.stream/mt/plex/1130/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5f8746eabd529300418246d9" tvg-id="5f8746eabd529300418246d9" tvg-name="GUSTOTV" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/dab1a7cb1336ecbd21e804d506b3ba61.png" group-title="Food, Home & Culture",GUSTOTV
 https://gustoaaaa-gustous-plex-4p17q.amagi.tv/playlist/gustoAAAA-gustous-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6244cf3c742b0d58cd4f2514" tvg-id="6244cf3c742b0d58cd4f2514" tvg-name="Hallmark Movies & More" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="Bingeworthy",Hallmark Movies & More
@@ -867,8 +861,6 @@ https://amg00375-fusemedia-amg00375c3-plex-us-747.playouts.now.amagi.tv/playlist
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66213052abd90e037ccd1fe4.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-629e522ed1bc5f1b16c6b98d" tvg-id="629e522ed1bc5f1b16c6b98d" tvg-name="Outside" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e0d4f5b6-5127-441d-8b30-f547cc0b4ed5/Outside_Logo_light_1500x1000.png" group-title="Sports",Outside
 https://amg00354-outsidetv-outsidetv-plex-g7ibd.amagi.tv/playlist/amg00354-outsidetv-outsidetv-plex/playlist.m3u8
-#EXTINF:-1 channel-id="plex-62a388865440744efae8e243" tvg-id="62a388865440744efae8e243" tvg-name="Overtime" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9601711e-66df-4bdb-ae7a-611b8673b90a/Light_Logo_LGrdx.png" group-title="Sports",Overtime
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-62a388865440744efae8e243.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6467891c73e5e029428f0e18" tvg-id="6467891c73e5e029428f0e18" tvg-name="Oxygen True Crime Archives" tvg-logo="https://provider-static.plex.tv/3/epg/channels/logos/gracenote/3baa91b801c24aacb6d68db7f5c697cf.png" group-title="True Crime",Oxygen True Crime Archives
 https://ch250-plex-xumoent.fast.vsnt.net/live/master_1.m3u8
 #EXTINF:-1 channel-id="plex-646c0dfbfb58444e4e1e262d" tvg-id="646c0dfbfb58444e4e1e262d" tvg-name="Pac-12 Insider" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a3c09b3c-9f7e-40e9-b14e-5174a45ad551/P12_Insider_blue_-_Sean_Kent.png" group-title="Sports",Pac-12 Insider
@@ -911,8 +903,6 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-643f0ecd76de
 https://linear-1006.frequency.stream/mt/plex/1006/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6583507e0938f2993a23375c" tvg-id="6583507e0938f2993a23375c" tvg-name="PickleballTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5c3ddbf2-e5f5-4764-92eb-8276e6a54e38/pbtv_1_1500_x_1000___Logo_Dark_BG_1__-_Ari_Brock.png" group-title="Sports",PickleballTV
 https://amg01444-tennischannel-amg01444c3-plex-us-2130.playouts.now.amagi.tv/playlist/amg01444-tennischannelfast-pickleball-plexus/playlist.m3u8
-#EXTINF:-1 channel-id="plex-63ec0b739866d8d2120ac759" tvg-id="63ec0b739866d8d2120ac759" tvg-name="PickleTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png" group-title="Sports",PickleTV
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63ec0b739866d8d2120ac759.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6876f76054325376973fd314" tvg-id="6876f76054325376973fd314" tvg-name="Pink Panther" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3c31975b-e818-4f3b-bbe2-7e433a07d5f0/PinkPanther_logo_dark_-_Carl_HoffeldercolorwhittexteREX.png" group-title="Classics",Pink Panther
 https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6a16eb29c699bd41112bb703" tvg-id="6a16eb29c699bd41112bb703" tvg-name="Pitufo TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d5c6efe9-c6ac-46d8-908d-affc94beefc0/pitufotv_logo_dark_-_Jordan_Warkol.png" group-title="En Español",Pitufo TV
@@ -1401,5 +1391,3 @@ https://lotus.stingray.com/manifest/zenlife-zen001-montreal/plex/master.m3u8
 https://atresmedia-zitv-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-62efba6588a16bb7d6b6fb58" tvg-id="62efba6588a16bb7d6b6fb58" tvg-name="Éxitos del Momento" tvg-logo="https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png" group-title="Music",Éxitos del Momento
 https://lotus.stingray.com/manifest/ose-190ads-montreal/plextv/master.m3u8
-#EXTINF:-1 channel-id="plex-65f0de01046e6131ecc31845" tvg-id="65f0de01046e6131ecc31845" tvg-name="ÚN TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e2392026-a01b-4e8e-a972-c2fc26f591cf/CONDISTA-UN_TV-1500X1000.png" group-title="En Español",ÚN TV
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65f0de01046e6131ecc31845.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn

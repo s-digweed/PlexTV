@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T15:09:07.813097+00:00",
+  "generated": "2026-12-03T02:09:00.191553+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -2095,19 +2095,6 @@
         ],
         "region": "us"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "6a1610bebdf296985fd95603-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "6a1610bebdf296985fd95603-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -2602,19 +2589,6 @@
         ],
         "region": "us"
       },
-      "62a388865440744efae8e243": {
-        "id": "6a1610bebdf296985fd95603-62a388865440744efae8e243",
-        "slug": "overtime",
-        "gridKey": "62a388865440744efae8e243",
-        "name": "Overtime",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/9601711e-66df-4bdb-ae7a-611b8673b90a/Light_Logo_LGrdx.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-62a388865440744efae8e243.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
       "6a9512a7f534d4312a699c22": {
         "id": "6a1610bebdf296985fd95603-6a9512a7f534d4312a699c22",
         "slug": "swac-tv",
@@ -2649,19 +2623,6 @@
         "logo": "https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6d37acb509ed72b6cc59cdb32828cbc0.png",
         "callSign": "FUEL",
         "key": "/library/parts/6a1610bebdf296985fd95603-62d15f16001c04178f555e40.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "6a1610bebdf296985fd95603-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/6a1610bebdf296985fd95603-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -4864,19 +4825,6 @@
         ],
         "region": "us"
       },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "6a1610bebdf296985fd95603-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6a8786c4fa0d0293e2681b7c.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "us"
-      },
       "67d9a3d663c5439aeaf61305": {
         "id": "6a1610bebdf296985fd95603-67d9a3d663c5439aeaf61305",
         "slug": "the-bold-and-the-beautiful",
@@ -5067,19 +5015,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4a755121-3503-4036-9727-5a301db01c17/Plex_Classic_Family_Feud_Logo_1500x1000-Full_Color_-_Patty_Gopez.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "us"
-      },
-      "64d2bdf1b18b113e0c610113": {
-        "id": "6a1610bebdf296985fd95603-64d2bdf1b18b113e0c610113",
-        "slug": "gametvgo-2",
-        "gridKey": "64d2bdf1b18b113e0c610113",
-        "name": "GameTVGO",
-        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8c3aad2c9b28628409cee12512aecb32.png",
-        "callSign": "GTVGO",
-        "key": "/library/parts/6a1610bebdf296985fd95603-64d2bdf1b18b113e0c610113.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -7893,19 +7828,6 @@
         ],
         "region": "us"
       },
-      "65f0de01046e6131ecc31845": {
-        "id": "6a1610bebdf296985fd95603-65f0de01046e6131ecc31845",
-        "slug": "un-tv",
-        "gridKey": "65f0de01046e6131ecc31845",
-        "name": "ÚN TV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/e2392026-a01b-4e8e-a972-c2fc26f591cf/CONDISTA-UN_TV-1500X1000.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-65f0de01046e6131ecc31845.m3u8",
-        "genres": [
-          "En Español"
-        ],
-        "region": "us"
-      },
       "6ae26499c47391f517e43755": {
         "id": "6a1610bebdf296985fd95603-6ae26499c47391f517e43755",
         "slug": "comercio-tv-2",
@@ -10495,19 +10417,6 @@
         ],
         "region": "ca"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "647f8d22a2fc3fadb4721685-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "ca"
-      },
       "6aa9c4a3083227098739435b": {
         "id": "647f8d22a2fc3fadb4721685-6aa9c4a3083227098739435b",
         "slug": "man-city-24-7",
@@ -10828,19 +10737,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "ca"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "647f8d22a2fc3fadb4721685-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -12458,19 +12354,6 @@
         ],
         "region": "ca"
       },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "647f8d22a2fc3fadb4721685-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6a8786c4fa0d0293e2681b7c.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "ca"
-      },
       "652a8b001b5c74bc83cf727c": {
         "id": "647f8d22a2fc3fadb4721685-652a8b001b5c74bc83cf727c",
         "slug": "dog-whisperer",
@@ -12583,19 +12466,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/570e54aa-3cb9-4676-a11e-5aabb2bca2ce/WipeoutXtra_Logo_Light_1500x1000_-_Harry_Marshall.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6515fb621fc969615e69d16e.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "ca"
-      },
-      "64d2bdf1b18b113e0c610113": {
-        "id": "647f8d22a2fc3fadb4721685-64d2bdf1b18b113e0c610113",
-        "slug": "gametvgo-2",
-        "gridKey": "64d2bdf1b18b113e0c610113",
-        "name": "GameTVGO",
-        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8c3aad2c9b28628409cee12512aecb32.png",
-        "callSign": "GTVGO",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-64d2bdf1b18b113e0c610113.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -16451,19 +16321,6 @@
         ],
         "region": "gb"
       },
-      "606605549dbfca002d2ae877": {
-        "id": "64305451fc3be5947773c339-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/64305451fc3be5947773c339-606605549dbfca002d2ae877.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "gb"
-      },
       "605a309dc5acdc002c7a20aa": {
         "id": "64305451fc3be5947773c339-605a309dc5acdc002c7a20aa",
         "slug": "for-the-fans",
@@ -16511,19 +16368,6 @@
         "logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-5fd115bdb7ef8d002dcf1820.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "gb"
-      },
-      "63ec0b739866d8d2120ac759": {
-        "id": "64305451fc3be5947773c339-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-63ec0b739866d8d2120ac759.m3u8",
         "genres": [
           "Sports"
         ],
@@ -17772,19 +17616,6 @@
         "logo": "https://provider-static.plex.tv/7/epg/channels/logos/gracenote/7c58aad36639018b2b88c6ef55abf98a.png",
         "callSign": "DOGWHSP",
         "key": "/library/parts/64305451fc3be5947773c339-652a8b001b5c74bc83cf727c.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "gb"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "64305451fc3be5947773c339-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/64305451fc3be5947773c339-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -20821,19 +20652,6 @@
         ],
         "region": "au"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "697140a85d851f5e69414688-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "au"
-      },
       "6615885e1eabecf2c9d56495": {
         "id": "697140a85d851f5e69414688-6615885e1eabecf2c9d56495",
         "slug": "monster-jam",
@@ -21141,19 +20959,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/a8716411-7f01-4f8b-bde3-e8390a6d14ce/SLOPES_logo_dark.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-616df1be2cf008a748c8cb53.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "au"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "697140a85d851f5e69414688-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/697140a85d851f5e69414688-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -21999,19 +21804,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cf1686ce-71c2-46fb-a233-d9bde1c7d35d/CBC-Q-WithTomPower_Plex_LOGO-WHITE_791x1000RDX.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-6aa776a1fc710687a8b4db41.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "au"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "697140a85d851f5e69414688-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/697140a85d851f5e69414688-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -24554,19 +24346,6 @@
         ],
         "region": "nz"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nz"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -24874,19 +24653,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nz"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -25589,19 +25355,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "nz"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -28443,19 +28196,6 @@
         ],
         "region": "mx"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "608049aefa2b8ae93c2c3a63-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "mx"
-      },
       "68017ed20268b77d02a5f4bd": {
         "id": "608049aefa2b8ae93c2c3a63-68017ed20268b77d02a5f4bd",
         "slug": "pga-tour",
@@ -28581,19 +28321,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-65e0c8c6d899afe817b9d224.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "mx"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "608049aefa2b8ae93c2c3a63-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -29236,19 +28963,6 @@
         ],
         "region": "mx"
       },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "608049aefa2b8ae93c2c3a63-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-6a8786c4fa0d0293e2681b7c.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "mx"
-      },
       "67d9a3d663c5439aeaf61305": {
         "id": "608049aefa2b8ae93c2c3a63-67d9a3d663c5439aeaf61305",
         "slug": "the-bold-and-the-beautiful",
@@ -29608,19 +29322,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/52b33d5e-f48e-472d-896c-94759eccc1e4/5-Minute_Crafts_1500x1000_White.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-63894c1965b848bf2c8a7800.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "mx"
-      },
-      "65f0dd1c926fdb0e3f8d68b4": {
-        "id": "608049aefa2b8ae93c2c3a63-65f0dd1c926fdb0e3f8d68b4",
-        "slug": "un-tv-3",
-        "gridKey": "65f0dd1c926fdb0e3f8d68b4",
-        "name": "ÚN TV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/8b8f3c91-fb10-490f-addb-a2c74e0d4041/CONDISTA-UN_TV-1500X1000.png",
-        "callSign": "",
-        "key": "/library/parts/608049aefa2b8ae93c2c3a63-65f0dd1c926fdb0e3f8d68b4.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -32046,19 +31747,6 @@
         ],
         "region": "es"
       },
-      "606605549dbfca002d2ae877": {
-        "id": "643054b1fc3be59477853717-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/643054b1fc3be59477853717-606605549dbfca002d2ae877.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "es"
-      },
       "5fd115bdb7ef8d002dcf1820": {
         "id": "643054b1fc3be59477853717-5fd115bdb7ef8d002dcf1820",
         "slug": "hard-knocks",
@@ -32314,19 +32002,6 @@
         "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8248dd05395e0b18c87a4a92d5b9cb84.png",
         "callSign": "PRSTUP",
         "key": "/library/parts/643054b1fc3be59477853717-63628eb88e4b18ca22f897dc.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "es"
-      },
-      "63ec0b739866d8d2120ac759": {
-        "id": "643054b1fc3be59477853717-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/643054b1fc3be59477853717-63ec0b739866d8d2120ac759.m3u8",
         "genres": [
           "Sports"
         ],
@@ -32886,19 +32561,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/761a81a4-bd1e-4250-a143-d5f7359414fd/The_Bold_And_The_Beautiful_TT_WHT_RDX.png",
         "callSign": "",
         "key": "/library/parts/643054b1fc3be59477853717-67d9a3d663c5439aeaf61305.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "es"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "643054b1fc3be59477853717-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/643054b1fc3be59477853717-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -35285,19 +34947,6 @@
         ],
         "region": "fr"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "6430aa45fc3be5947780904e-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/6430aa45fc3be5947780904e-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fr"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "6430aa45fc3be5947780904e-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -35410,19 +35059,6 @@
         "logo": "https://provider-static.plex.tv/epg/images/ott_channels/logos/hardknocks_logo_dark.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-5fd115bdb7ef8d002dcf1820.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fr"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "6430aa45fc3be5947780904e-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/6430aa45fc3be5947780904e-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -36151,19 +35787,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/761a81a4-bd1e-4250-a143-d5f7359414fd/The_Bold_And_The_Beautiful_TT_WHT_RDX.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-67d9a3d663c5439aeaf61305.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "fr"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "6430aa45fc3be5947780904e-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/6430aa45fc3be5947780904e-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -38602,19 +38225,6 @@
         ],
         "region": "de"
       },
-      "606605549dbfca002d2ae877": {
-        "id": "635177ecff6cd5445d7f9b0b-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-606605549dbfca002d2ae877.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "de"
-      },
       "67f45ef989089d917e1b1634": {
         "id": "635177ecff6cd5445d7f9b0b-67f45ef989089d917e1b1634",
         "slug": "unbeaten-2",
@@ -38883,19 +38493,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/a3c09b3c-9f7e-40e9-b14e-5174a45ad551/P12_Insider_blue_-_Sean_Kent.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-646c0dfbfb58444e4e1e262d.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "de"
-      },
-      "63ec0b739866d8d2120ac759": {
-        "id": "635177ecff6cd5445d7f9b0b-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-63ec0b739866d8d2120ac759.m3u8",
         "genres": [
           "Sports"
         ],
@@ -39390,19 +38987,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd9c928b-8bf5-408f-b640-a6d1b97a6a69/nosey_green.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-5f0ff262d71dcb00449ec015.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "de"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "635177ecff6cd5445d7f9b0b-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -41893,32 +41477,6 @@
         ],
         "region": "br"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "646546f35db8ada4c8edd7e5-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "br"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "646546f35db8ada4c8edd7e5-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-606605549dbfca002d2ae877.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "br"
-      },
       "6615885e1eabecf2c9d56495": {
         "id": "646546f35db8ada4c8edd7e5-6615885e1eabecf2c9d56495",
         "slug": "monster-jam",
@@ -42707,19 +42265,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/42b035f7-d085-4605-89e2-fb708c3e1794/JudgeNosey_Logo_Color-whitetxt.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-5f0ff262d71dcb00449ec018.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "br"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "646546f35db8ada4c8edd7e5-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -45015,19 +44560,6 @@
         ],
         "region": "in"
       },
-      "606605549dbfca002d2ae877": {
-        "id": "698f7631338300003d436270-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/698f7631338300003d436270-606605549dbfca002d2ae877.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "in"
-      },
       "5fd115b8b7ef8d002dcf1817": {
         "id": "698f7631338300003d436270-5fd115b8b7ef8d002dcf1817",
         "slug": "waypoint-tv",
@@ -45452,19 +44984,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/761a81a4-bd1e-4250-a143-d5f7359414fd/The_Bold_And_The_Beautiful_TT_WHT_RDX.png",
         "callSign": "",
         "key": "/library/parts/698f7631338300003d436270-67d9a3d663c5439aeaf61305.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "in"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "698f7631338300003d436270-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/698f7631338300003d436270-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -47162,19 +46681,6 @@
         ],
         "region": "jp"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "jp"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -47456,19 +46962,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "jp"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -47846,19 +47339,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "jp"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -49465,19 +48945,6 @@
         ],
         "region": "kr"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "kr"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -49746,19 +49213,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "kr"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -50136,19 +49590,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "kr"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -52002,19 +51443,6 @@
         ],
         "region": "se"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "se"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -52309,19 +51737,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "se"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -52972,19 +52387,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "se"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -55124,19 +54526,6 @@
         ],
         "region": "nl"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nl"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -55418,19 +54807,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "nl"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -55938,19 +55314,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "nl"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -58207,19 +57570,6 @@
         ],
         "region": "no"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "no"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -58514,19 +57864,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "no"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -59177,19 +58514,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "no"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -61433,19 +60757,6 @@
         ],
         "region": "fi"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fi"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -61740,19 +61051,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "fi"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -62364,19 +61662,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "fi"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -64607,19 +63892,6 @@
         ],
         "region": "dk"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "dk"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -64914,19 +64186,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "dk"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -65577,19 +64836,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "dk"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -67677,19 +66923,6 @@
         ],
         "region": "is"
       },
-      "63ec0b739866d8d2120ac759": {
-        "id": "5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759",
-        "slug": "pickletv",
-        "gridKey": "63ec0b739866d8d2120ac759",
-        "name": "PickleTV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6b1c4bff-1077-4ba0-a8d6-f4c39365f126/PickleTV_1500x1000_3_ChannelLogoLight_Casey_Murawskirdx.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-63ec0b739866d8d2120ac759.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "is"
-      },
       "6a90b2b5c0870218305e909b": {
         "id": "5e20b730f2f8d5003d739db7-6a90b2b5c0870218305e909b",
         "slug": "tennis-tv",
@@ -67971,19 +67204,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-6a9512a7f534d4312a699c22.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "is"
-      },
-      "606605549dbfca002d2ae877": {
-        "id": "5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877",
-        "slug": "fight-network",
-        "gridKey": "606605549dbfca002d2ae877",
-        "name": "Fight Network",
-        "logo": "https://provider-static.plex.tv/f/epg/channels/logos/gracenote/f6e88714b4dae6026720d36ad9de611f.png",
-        "callSign": "FIGHTNS",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-606605549dbfca002d2ae877.m3u8",
         "genres": [
           "Sports"
         ],
@@ -68491,19 +67711,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/4bb7ff60-6011-4afa-aa7f-70e38e6f4dcf/Plex_BODP_logoWHT_BLUE_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-66e4cbef38de9754b6b13e90.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "is"
-      },
-      "6a8786c4fa0d0293e2681b7c": {
-        "id": "5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c",
-        "slug": "growthday-network",
-        "gridKey": "6a8786c4fa0d0293e2681b7c",
-        "name": "GrowthDay Network",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b2cf9ac1-5403-4568-b5d5-23f4629f4e71/GrowthDay_Network_1500_1000_ALL_WHITE_logo_Plex_-_Dan_Goodman.png",
-        "callSign": "",
-        "key": "/library/parts/5e20b730f2f8d5003d739db7-6a8786c4fa0d0293e2681b7c.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
