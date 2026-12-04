@@ -99,6 +99,10 @@ https://amg01821-amg01821c23-plex-spain-5432.playouts.now.amagi.tv/playlist/amg0
 https://amg01796-amg01796c13-plex-gb-11295.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-66840707cd6f1d3940941153" tvg-id="66840707cd6f1d3940941153" tvg-name="Curro Jimenez" tvg-logo="https://provider-static.plex.tv/epg/cms/production/69a3e9ee-ac42-4afd-970d-f8c7a7caad63/Runtime_ES_Curro_Jimenez_Dark_Mode_Logordx.png" group-title="Classics",Curro Jimenez
 https://run-cj-es.otteravision.com/run/cj_es/cj_es_720.m3u8
+#EXTINF:-1 channel-id="plex-63c75ae68da49c3e117b7fb5" tvg-id="63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="En Español",Daystar Español
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222907/RltHmt3HUQOSfWg6qRIlyg/1800230400/master.m3u8
+#EXTINF:-1 channel-id="plex-5fc705d7598c41002da3d4dc" tvg-id="5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Daytime TV & Games",Daystar Television Network
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/MLETdaNzEaIeIqQ2e6HpnQ/1800230400/master.m3u8
 #EXTINF:-1 channel-id="plex-6674b68af04cf4bb9233c916" tvg-id="6674b68af04cf4bb9233c916" tvg-name="Death Valley Days" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2194eb4-c78d-4502-a3ab-616eb2624c7d/FilmRise_DeathValleyDays_White_LogoRDX.png" group-title="Classics",Death Valley Days
 https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6674b68af04cf4bb9233c916.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6449369eb3ff17382cae5801" tvg-id="6449369eb3ff17382cae5801" tvg-name="Dick Van Dyke" tvg-logo="https://provider-static.plex.tv/epg/cms/production/03fe73df-6585-49b7-bdd5-5ea605c4086f/FilmRise_DickVanDykeShow_Logo_Color.png" group-title="Classics",Dick Van Dyke
@@ -497,6 +501,8 @@ https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-5f0ff266d71d
 https://amg00735-amg00735c15-plex-us-4211.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6880001d015fe7e375a1a0a8" tvg-id="6880001d015fe7e375a1a0a8" tvg-name="Wedotv Amor Piel Salvaje" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7aa34d17-de26-4b64-b4cc-628d572de91f/PielLight_Logo__1_.png" group-title="Bingeworthy",Wedotv Amor Piel Salvaje
 https://amg00735-amg00735c47-plex-spain-8903.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedotvamorpielsalvajespanish-plexspain/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b058defe15be785f72934c6" tvg-id="6b058defe15be785f72934c6" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png" group-title="Food, Home & Culture",Wedotv Cars
+https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-6b058defe15be785f72934c6.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-60d4edddb2fdec002c141135" tvg-id="60d4edddb2fdec002c141135" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png" group-title="Explore",WildEarth
 https://plexaaaaa-wildearth-plex-t4zha.amagi.tv/playlist/plexAAAAA-wildearth-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-68645f7c1a2f321847ec0393" tvg-id="68645f7c1a2f321847ec0393" tvg-name="Wineman" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9a15a24f-c9ae-40f1-b9e5-16a95f4b650c/Wineman_whiteRDX.png" group-title="Explore",Wineman

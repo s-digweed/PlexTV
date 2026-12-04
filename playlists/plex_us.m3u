@@ -17,7 +17,7 @@ https://amg02051-soulpublishing-amg02051c7-plex-us-306.playouts.now.amagi.tv/pla
 https://amg00353-amg00353c49-plex-us-8288.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-50centaction-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-668561babc1490a2f408f30c" tvg-id="668561babc1490a2f408f30c" tvg-name="60 Minutes" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/82812784b8473a95c27de471925a490c.png" group-title="News",60 Minutes
 https://60mi203g0hb.airspace-cdn.cbsivideo.com/master_1.m3u8
-#EXTINF:-1 channel-id="plex-65fca98c60dc164e8f272332" tvg-id="65fca98c60dc164e8f272332" tvg-name="80's Sitcom Flashback" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6a33b82d-db12-4f5d-8f8f-d49c803dce6a/LogoColor1500RDX.png" group-title="Classics",80's Sitcom Flashback
+#EXTINF:-1 channel-id="plex-65fca98c60dc164e8f272332" tvg-id="65fca98c60dc164e8f272332" tvg-name="80's Sitcom Flashback" tvg-logo="https://provider-static.plex.tv/epg/cms/production/847d5d44-3a4a-4870-8bdf-3fa59c270030/80sLogoColor1500RDX.png" group-title="Classics",80's Sitcom Flashback
 https://amg02208-dlt-amg02208c1-plex-us-2693.playouts.now.amagi.tv/playlist/amg02208-dltentertainment-80ssitcom-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6674b595f04cf4bb9233c914" tvg-id="6674b595f04cf4bb9233c914" tvg-name="A Touch of Frost" tvg-logo="https://provider-static.plex.tv/epg/cms/production/43848ac4-62a9-4cdc-ace0-e15661a2e748/FilmRise_TouchOfFrostA_Logo_WhiteRDX.png" group-title="Bingeworthy",A Touch of Frost
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6674b595f04cf4bb9233c914.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
@@ -313,6 +313,10 @@ https://amg00276-aetelevisionnet-dancemoms-plex-bhz1w.amagi.tv/playlist/amg00276
 https://tricoast-tv-dark-matter-01-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5fc70600598c41002da3dd19" tvg-id="5fc70600598c41002da3dd19" tvg-name="Dateline" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4edb090c44538616547b7a5eba9a264f.png" group-title="True Crime",Dateline
 https://plex-xumoent-ch1012-9xq36.fast.nbcuni.com/live/master_1.m3u8
+#EXTINF:-1 channel-id="plex-63c75ae68da49c3e117b7fb5" tvg-id="63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="En Español",Daystar Español
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222907/RltHmt3HUQOSfWg6qRIlyg/1800230400/master.m3u8
+#EXTINF:-1 channel-id="plex-5fc705d7598c41002da3d4dc" tvg-id="5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Daytime TV & Games",Daystar Television Network
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/MLETdaNzEaIeIqQ2e6HpnQ/1800230400/master.m3u8
 #EXTINF:-1 channel-id="plex-6954299e3ea890246dc21520" tvg-id="6954299e3ea890246dc21520" tvg-name="DAZN Ringside" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a80e755e-06ee-438a-9b24-628f0ebb1c81/PLEX-Channel_Logos-1500x1000WHITE.png" group-title="Sports",DAZN Ringside
 https://amg00451-dazn-amg00451c9-plex-us-11069.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6516023b1fc969615e69d172" tvg-id="6516023b1fc969615e69d172" tvg-name="Deal Or No Deal" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7c21d6f3-1bf2-414e-aee0-c2b1365d228b/DOND_Logo_Light_1500x1000_-_Harry_Marshall__1_.png" group-title="Daytime TV & Games",Deal Or No Deal
@@ -343,7 +347,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-652a8b001b5c
 https://amg00426-littledotstudio-donttellbride-plex-21080.amagi.tv/playlist/amg00426-littledotstudio-donttellbride-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5efe1de8e0b3f5003f5d9f91" tvg-id="5efe1de8e0b3f5003f5d9f91" tvg-name="Dove" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/469642f061a28ac48bda96a68cac8029.png" group-title="Movies",Dove
 https://linear-896.frequency.stream/dist/plex/896/hls/master/playlist.m3u8
-#EXTINF:-1 channel-id="plex-67858517d3749c9bdd4d2ecf" tvg-id="67858517d3749c9bdd4d2ecf" tvg-name="DP World Tour" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6825374-e7ca-4fc3-8714-ba6752a8b286/DPWorldTour_1500x1000_for_dark_bgd_-_Eddie_Hunter-Higgins.png" group-title="Sports",DP World Tour
+#EXTINF:-1 channel-id="plex-67858517d3749c9bdd4d2ecf" tvg-id="67858517d3749c9bdd4d2ecf" tvg-name="DP World Tour" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a948d376-6fae-4710-a3aa-8548bf965775/DPWT_light_transparent_background_1500x1000.png" group-title="Sports",DP World Tour
 https://amg12058-amg12058c6-plex-us-6125.playouts.now.amagi.tv/playlist/amg12058-c15medianetworkslimitedfast-dpworldtourgolf-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6449369eb3ff17382cae5807" tvg-id="6449369eb3ff17382cae5807" tvg-name="Dr. G: Medical Examiner" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6af3c623-6bc7-4062-8c5a-c278bc81ba96/FilmRise_DRGMedicalExaminer_Logo_Color.png" group-title="True Crime",Dr. G: Medical Examiner
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6449369eb3ff17382cae5807.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
@@ -1011,6 +1015,8 @@ https://amg00163-amg00163c15-plex-us-7499.playouts.now.amagi.tv/playlist/amg0016
 https://amg00163-shoutfactory-shoutfactory-plex-ruvut.amagi.tv/playlist/amg00163-shoutfactory-shoutfactory-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-656235425dbccec83a87b645" tvg-id="656235425dbccec83a87b645" tvg-name="Silent Witness|New Tricks" tvg-logo="https://provider-static.plex.tv/epg/cms/production/877f1e84-0244-4a3f-ada4-fe7c2e41df9b/SILENT_WITNESS_PLEX_BRAND_CHANNEL_Logo_Light_1500X1000_Caitlin_Schiffer__1_.png" group-title="Bingeworthy",Silent Witness|New Tricks
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-656235425dbccec83a87b645.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
+#EXTINF:-1 channel-id="plex-6b05903de15be785f72934ca" tvg-id="6b05903de15be785f72934ca" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8b48ac7e-0521-4e7f-909f-d6958bfa7f52/S_SWC_1500x1000_logo_for_dark_bgd.png" group-title="Sports",Ski & Snowboard World Cup
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b05903de15be785f72934ca.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-5f170d62b898490041b49374" tvg-id="5f170d62b898490041b49374" tvg-name="SKWAD" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/skwad-logo.png" group-title="Kids & Family",SKWAD
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5f170d62b898490041b49374.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-5fc705eea2236e002d69f5ae" tvg-id="5fc705eea2236e002d69f5ae" tvg-name="Slightly Off IFC" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/836ae5bf33d76b6a6bbb10e510978b11.png" group-title="Comedy",Slightly Off IFC
@@ -1329,6 +1335,8 @@ https://ldsaaaaaa-wonder-plex-e6km7.amagi.tv/playlist/ldsAAAAAA-wonder-plex/play
 https://newidco-billiardstv-1-eu.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-69a51ab83eb39481c7edd561" tvg-id="69a51ab83eb39481c7edd561" tvg-name="World of Love Island" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a3a475ee-8fe6-488a-81b9-b17d0aadf58b/WorldOfLoveIsland_Logo_Colour_1500X1000.png" group-title="Reality",World of Love Island
 https://amg00654-amg00654c39-plex-international-11499.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b059146e15be785f72934cc" tvg-id="6b059146e15be785f72934cc" tvg-name="World Rally Championship" tvg-logo="https://provider-static.plex.tv/epg/cms/production/476e5ace-6df1-4aa5-abec-c365dcd655ce/WRC_Channel_light_transparent_background_1500x1000.png" group-title="Sports",World Rally Championship
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b059146e15be785f72934cc.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-652875586425fdb1f32d2169" tvg-id="652875586425fdb1f32d2169" tvg-name="World Surf League 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png" group-title="Sports",World Surf League 24/7
 https://linear-627.frequency.stream/mt/plex/627/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-65829ef26b91be4547aa153a" tvg-id="65829ef26b91be4547aa153a" tvg-name="World's Most Evil Killers" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a3669d89-4856-4b6e-9819-df6b6bfe1489/FilmRise_WorldsMostEvilKillers_Logo_Color.png" group-title="True Crime",World's Most Evil Killers

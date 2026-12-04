@@ -133,6 +133,10 @@ https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
 https://linear-549.frequency.stream/mt/plex-uk/549/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6615360a8423b8d7e61a099c" tvg-id="6615360a8423b8d7e61a099c" tvg-name="Crime Scene TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/15c628ca-8ef6-4074-873c-8f491ed51f55/crime_scene_tv_white.png" group-title="True Crime",Crime Scene TV
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-6615360a8423b8d7e61a099c.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
+#EXTINF:-1 channel-id="plex-63c75ae68da49c3e117b7fb5" tvg-id="63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="En Español",Daystar Español
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222907/RltHmt3HUQOSfWg6qRIlyg/1800230400/master.m3u8
+#EXTINF:-1 channel-id="plex-5fc705d7598c41002da3d4dc" tvg-id="5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Daytime TV & Games",Daystar Television Network
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/MLETdaNzEaIeIqQ2e6HpnQ/1800230400/master.m3u8
 #EXTINF:-1 channel-id="plex-66c3d509d263903b4c6d9920" tvg-id="66c3d509d263903b4c6d9920" tvg-name="DEAL MASTERS" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ecd7861d-2efc-405e-abf5-c061c7990fe2/Deal-Masters_Logo_Dark_-_Greta_WilliamsRDX.png" group-title="Reality",DEAL MASTERS
 https://amg00841-aeemea-amg00841c8-plex-uk-4532.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-dealmastersrakuten-plexuk/playlist.m3u8
 #EXTINF:-1 channel-id="plex-66855a2a714fe577eb7db920" tvg-id="66855a2a714fe577eb7db920" tvg-name="Deal Or No Deal" tvg-logo="https://provider-static.plex.tv/epg/cms/production/15f53c2f-081e-47a5-aa7d-5bcabc7ee8bd/DOND_Logo_Light_1500x1000_-_Harry_Marshall__1___1_.png" group-title="Daytime TV & Games",Deal Or No Deal

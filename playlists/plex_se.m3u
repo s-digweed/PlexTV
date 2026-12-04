@@ -85,6 +85,10 @@ https://dltcbyrjz4q6b.cloudfront.net/scheduler/scheduleMaster/418.m3u8
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6a2ebe88e11aec3ec320bece.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69ac436be657bab5f7a9b7e1" tvg-id="69ac436be657bab5f7a9b7e1" tvg-name="Dance Moms" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9de17fb6-49cb-4824-8295-d05349523f45/Dance_Moms_Logo_STACKED_WHITE_RDX.png" group-title="Reality",Dance Moms
 https://amg26277-amg26277c3-plex-norway-11586.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-63c75ae68da49c3e117b7fb5" tvg-id="63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png" group-title="En Español",Daystar Español
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222907/RltHmt3HUQOSfWg6qRIlyg/1800230400/master.m3u8
+#EXTINF:-1 channel-id="plex-5fc705d7598c41002da3d4dc" tvg-id="5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png" group-title="Daytime TV & Games",Daystar Television Network
+https://hls-live-media-gc.cdn01.net/mpegts/232076_2222904/MLETdaNzEaIeIqQ2e6HpnQ/1800230400/master.m3u8
 #EXTINF:-1 channel-id="plex-6674b68af04cf4bb9233c916" tvg-id="6674b68af04cf4bb9233c916" tvg-name="Death Valley Days" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f2194eb4-c78d-4502-a3ab-616eb2624c7d/FilmRise_DeathValleyDays_White_LogoRDX.png" group-title="Classics",Death Valley Days
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6674b68af04cf4bb9233c916.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-6449369eb3ff17382cae5801" tvg-id="6449369eb3ff17382cae5801" tvg-name="Dick Van Dyke" tvg-logo="https://provider-static.plex.tv/epg/cms/production/03fe73df-6585-49b7-bdd5-5ea605c4086f/FilmRise_DickVanDykeShow_Logo_Color.png" group-title="Classics",Dick Van Dyke

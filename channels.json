@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:13:06.219279+00:00",
+  "generated": "2026-12-04T10:41:30.046117+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -2212,6 +2212,19 @@
         ],
         "region": "us"
       },
+      "6b059146e15be785f72934cc": {
+        "id": "6a1610bebdf296985fd95603-6b059146e15be785f72934cc",
+        "slug": "world-rally-championship",
+        "gridKey": "6b059146e15be785f72934cc",
+        "name": "World Rally Championship",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/476e5ace-6df1-4aa5-abec-c365dcd655ce/WRC_Channel_light_transparent_background_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b059146e15be785f72934cc.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "us"
+      },
       "60aeb5cd87f9b1002ce12323": {
         "id": "6a1610bebdf296985fd95603-60aeb5cd87f9b1002ce12323",
         "slug": "nhra-tv",
@@ -2243,7 +2256,7 @@
         "slug": "dp-world-tour",
         "gridKey": "67858517d3749c9bdd4d2ecf",
         "name": "DP World Tour",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/d6825374-e7ca-4fc3-8714-ba6752a8b286/DPWorldTour_1500x1000_for_dark_bgd_-_Eddie_Hunter-Higgins.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a948d376-6fae-4710-a3aa-8548bf965775/DPWT_light_transparent_background_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-67858517d3749c9bdd4d2ecf.m3u8",
         "genres": [
@@ -2407,19 +2420,6 @@
         ],
         "region": "us"
       },
-      "652875586425fdb1f32d2169": {
-        "id": "6a1610bebdf296985fd95603-652875586425fdb1f32d2169",
-        "slug": "world-surf-league-24-7",
-        "gridKey": "652875586425fdb1f32d2169",
-        "name": "World Surf League 24/7",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-652875586425fdb1f32d2169.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
       "63628eb88e4b18ca22f897dc": {
         "id": "6a1610bebdf296985fd95603-63628eb88e4b18ca22f897dc",
         "slug": "pursuitup",
@@ -2537,19 +2537,6 @@
         ],
         "region": "us"
       },
-      "6227c215c9f485cc7afe8c41": {
-        "id": "6a1610bebdf296985fd95603-6227c215c9f485cc7afe8c41",
-        "slug": "surfer-tv",
-        "gridKey": "6227c215c9f485cc7afe8c41",
-        "name": "Surfer TV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",
-        "callSign": "",
-        "key": "/library/parts/6a1610bebdf296985fd95603-6227c215c9f485cc7afe8c41.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "us"
-      },
       "63504925a97bd70eaef54f01": {
         "id": "6a1610bebdf296985fd95603-63504925a97bd70eaef54f01",
         "slug": "acl-cornhole-tv-2",
@@ -2571,6 +2558,45 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/573ed04e-775e-41c9-a367-81b9597eff00/Channel_Logo_Color_Evann_D___AdamoRDX_WHT_LETTERS.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-6970fdabbde579fb71262401.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "us"
+      },
+      "6227c215c9f485cc7afe8c41": {
+        "id": "6a1610bebdf296985fd95603-6227c215c9f485cc7afe8c41",
+        "slug": "surfer-tv",
+        "gridKey": "6227c215c9f485cc7afe8c41",
+        "name": "Surfer TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6227c215c9f485cc7afe8c41.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "us"
+      },
+      "652875586425fdb1f32d2169": {
+        "id": "6a1610bebdf296985fd95603-652875586425fdb1f32d2169",
+        "slug": "world-surf-league-24-7",
+        "gridKey": "652875586425fdb1f32d2169",
+        "name": "World Surf League 24/7",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-652875586425fdb1f32d2169.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "us"
+      },
+      "6b05903de15be785f72934ca": {
+        "id": "6a1610bebdf296985fd95603-6b05903de15be785f72934ca",
+        "slug": "ski-and-snowboard-world-cup",
+        "gridKey": "6b05903de15be785f72934ca",
+        "name": "Ski & Snowboard World Cup",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8b48ac7e-0521-4e7f-909f-d6958bfa7f52/S_SWC_1500x1000_logo_for_dark_bgd.png",
+        "callSign": "",
+        "key": "/library/parts/6a1610bebdf296985fd95603-6b05903de15be785f72934ca.m3u8",
         "genres": [
           "Sports"
         ],
@@ -3608,7 +3634,7 @@
         "slug": "80s-sitcom-flashback",
         "gridKey": "65fca98c60dc164e8f272332",
         "name": "80's Sitcom Flashback",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/6a33b82d-db12-4f5d-8f8f-d49c803dce6a/LogoColor1500RDX.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/847d5d44-3a4a-4870-8bdf-3fa59c270030/80sLogoColor1500RDX.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-65fca98c60dc164e8f272332.m3u8",
         "genres": [
@@ -5158,6 +5184,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "us"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/6a1610bebdf296985fd95603-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -7550,6 +7589,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/c3cadef2-bd63-425b-a7d4-e48752f83c1d/CM-Plex-dark_logo-CanelaTV-hollywood_y_mas_-_Mariana_Gonzalez.png",
         "callSign": "",
         "key": "/library/parts/6a1610bebdf296985fd95603-64fba5f3214cf8b3b54b5ecc.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "us"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/6a1610bebdf296985fd95603-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -10378,6 +10430,19 @@
         ],
         "region": "ca"
       },
+      "6b059146e15be785f72934cc": {
+        "id": "647f8d22a2fc3fadb4721685-6b059146e15be785f72934cc",
+        "slug": "world-rally-championship",
+        "gridKey": "6b059146e15be785f72934cc",
+        "name": "World Rally Championship",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/476e5ace-6df1-4aa5-abec-c365dcd655ce/WRC_Channel_light_transparent_background_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b059146e15be785f72934cc.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "ca"
+      },
       "66fbf9cf128ab3f65b259bcb": {
         "id": "647f8d22a2fc3fadb4721685-66fbf9cf128ab3f65b259bcb",
         "slug": "willow-sports",
@@ -10409,7 +10474,7 @@
         "slug": "dp-world-tour",
         "gridKey": "67858517d3749c9bdd4d2ecf",
         "name": "DP World Tour",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/d6825374-e7ca-4fc3-8714-ba6752a8b286/DPWorldTour_1500x1000_for_dark_bgd_-_Eddie_Hunter-Higgins.png",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a948d376-6fae-4710-a3aa-8548bf965775/DPWT_light_transparent_background_1500x1000.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-67858517d3749c9bdd4d2ecf.m3u8",
         "genres": [
@@ -10425,19 +10490,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/9f57b1ce-cc1d-4269-9ed9-b4fc9b4f34d3/ManCity247-FAST-Logo-Mono-WhiteRDX.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-6aa9c4a3083227098739435b.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "ca"
-      },
-      "6227c215c9f485cc7afe8c41": {
-        "id": "647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41",
-        "slug": "surfer-tv",
-        "gridKey": "6227c215c9f485cc7afe8c41",
-        "name": "Surfer TV",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41.m3u8",
         "genres": [
           "Sports"
         ],
@@ -10729,19 +10781,6 @@
         ],
         "region": "ca"
       },
-      "652875586425fdb1f32d2169": {
-        "id": "647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169",
-        "slug": "world-surf-league-24-7",
-        "gridKey": "652875586425fdb1f32d2169",
-        "name": "World Surf League 24/7",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169.m3u8",
-        "genres": [
-          "Sports"
-        ],
-        "region": "ca"
-      },
       "6a109508cd23e9639dc7e94a": {
         "id": "647f8d22a2fc3fadb4721685-6a109508cd23e9639dc7e94a",
         "slug": "swerve-womens-sports",
@@ -10924,6 +10963,19 @@
         ],
         "region": "ca"
       },
+      "6b05903de15be785f72934ca": {
+        "id": "647f8d22a2fc3fadb4721685-6b05903de15be785f72934ca",
+        "slug": "ski-and-snowboard-world-cup",
+        "gridKey": "6b05903de15be785f72934ca",
+        "name": "Ski & Snowboard World Cup",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8b48ac7e-0521-4e7f-909f-d6958bfa7f52/S_SWC_1500x1000_logo_for_dark_bgd.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b05903de15be785f72934ca.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "ca"
+      },
       "616df1be2cf008a748c8cb53": {
         "id": "647f8d22a2fc3fadb4721685-616df1be2cf008a748c8cb53",
         "slug": "slopes",
@@ -10932,6 +10984,32 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/a8716411-7f01-4f8b-bde3-e8390a6d14ce/SLOPES_logo_dark.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-616df1be2cf008a748c8cb53.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "ca"
+      },
+      "652875586425fdb1f32d2169": {
+        "id": "647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169",
+        "slug": "world-surf-league-24-7",
+        "gridKey": "652875586425fdb1f32d2169",
+        "name": "World Surf League 24/7",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169.m3u8",
+        "genres": [
+          "Sports"
+        ],
+        "region": "ca"
+      },
+      "6227c215c9f485cc7afe8c41": {
+        "id": "647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41",
+        "slug": "surfer-tv",
+        "gridKey": "6227c215c9f485cc7afe8c41",
+        "name": "Surfer TV",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41.m3u8",
         "genres": [
           "Sports"
         ],
@@ -12523,6 +12601,19 @@
         ],
         "region": "ca"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "ca"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "647f8d22a2fc3fadb4721685-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -12674,6 +12765,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/d88193dd-489e-4dc8-8c54-04e154435ad3/Plex_MGTVWildest_Logo_DarkBackground_.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84.m3u8",
+        "genres": [
+          "Explore"
+        ],
+        "region": "ca"
+      },
+      "6b0dfa649f74d60f56b042e3": {
+        "id": "647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3",
+        "slug": "cbc-docs",
+        "gridKey": "6b0dfa649f74d60f56b042e3",
+        "name": "CBC Docs",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/0d0f5b88-752b-470b-b379-9d5d1d1c6198/CBC-Docs_Plex_LOGO-COL-ON-LIGHT_WHTRed_-_Catherine_CookRDX.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3.m3u8",
         "genres": [
           "Explore"
         ],
@@ -13849,19 +13953,6 @@
         ],
         "region": "ca"
       },
-      "6ad2b7bf301d72f12e9d1c03": {
-        "id": "647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03",
-        "slug": "tock-tock-movies",
-        "gridKey": "6ad2b7bf301d72f12e9d1c03",
-        "name": "Tock Tock Movies",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/a8cc6c5f-3f6d-4ff0-99f8-6bed9bb9ec9a/TockTock_logo_dark-bg_1500x1000.png",
-        "callSign": "",
-        "key": "/library/parts/647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03.m3u8",
-        "genres": [
-          "En Español"
-        ],
-        "region": "ca"
-      },
       "6a56bff72ad9d298044c58f8": {
         "id": "647f8d22a2fc3fadb4721685-6a56bff72ad9d298044c58f8",
         "slug": "deal-or-no-deal-5",
@@ -13909,6 +14000,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-64d4e82ac5d4668c9cb7b5df.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "ca"
+      },
+      "6ad2b7bf301d72f12e9d1c03": {
+        "id": "647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03",
+        "slug": "tock-tock-movies",
+        "gridKey": "6ad2b7bf301d72f12e9d1c03",
+        "name": "Tock Tock Movies",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/a8cc6c5f-3f6d-4ff0-99f8-6bed9bb9ec9a/TockTock_logo_dark-bg_1500x1000.png",
+        "callSign": "",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03.m3u8",
         "genres": [
           "En Español"
         ],
@@ -14078,6 +14182,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/fc750061-c748-4016-83e0-9f56a40a493c/Pelimex_red_logo_RDXC2.png",
         "callSign": "",
         "key": "/library/parts/647f8d22a2fc3fadb4721685-67db3546d66f778a752f7eaa.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "ca"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -17634,6 +17751,19 @@
         ],
         "region": "gb"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "64305451fc3be5947773c339-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/64305451fc3be5947773c339-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "gb"
+      },
       "6aa776a1fc710687a8b4db41": {
         "id": "64305451fc3be5947773c339-6aa776a1fc710687a8b4db41",
         "slug": "q-with-tom-power",
@@ -19254,6 +19384,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-64d4e82ac5d4668c9cb7b5df.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "gb"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "64305451fc3be5947773c339-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/64305451fc3be5947773c339-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -21796,6 +21939,19 @@
         ],
         "region": "au"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "697140a85d851f5e69414688-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/697140a85d851f5e69414688-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "au"
+      },
       "6aa776a1fc710687a8b4db41": {
         "id": "697140a85d851f5e69414688-6aa776a1fc710687a8b4db41",
         "slug": "q-with-tom-power",
@@ -23028,6 +23184,19 @@
         "key": "/library/parts/697140a85d851f5e69414688-6164a963766ab4f9f57e81b1.m3u8",
         "genres": [
           "Kids & Family"
+        ],
+        "region": "au"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5.m3u8",
+        "genres": [
+          "En Español"
         ],
         "region": "au"
       },
@@ -25490,6 +25659,19 @@
         ],
         "region": "nz"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "nz"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -26707,6 +26889,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "nz"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -29015,6 +29210,19 @@
         ],
         "region": "mx"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "608049aefa2b8ae93c2c3a63-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/608049aefa2b8ae93c2c3a63-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "mx"
+      },
       "614398a08f30fa61e0da7c97": {
         "id": "608049aefa2b8ae93c2c3a63-614398a08f30fa61e0da7c97",
         "slug": "true-history",
@@ -29283,6 +29491,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/dd243471-e956-4dec-a099-2f3351e1bf3a/Plex_Homeful_Logo-white_1500x1000_-_Nerissa_Jones__1_.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-6995ef6821d3ea5c24827b1b.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "mx"
+      },
+      "6b058defe15be785f72934c6": {
+        "id": "608049aefa2b8ae93c2c3a63-6b058defe15be785f72934c6",
+        "slug": "wedotv-cars-3",
+        "gridKey": "6b058defe15be785f72934c6",
+        "name": "Wedotv Cars",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png",
+        "callSign": "",
+        "key": "/library/parts/608049aefa2b8ae93c2c3a63-6b058defe15be785f72934c6.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -30232,6 +30453,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cc2b79be-49b6-49b0-95dc-be39ab298aca/FreeTVSureno_Circle_1500x1000_-_Ralph_Campillo__1_.png",
         "callSign": "",
         "key": "/library/parts/608049aefa2b8ae93c2c3a63-6018913fa15130002b284197.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "mx"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/608049aefa2b8ae93c2c3a63-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -32566,6 +32800,19 @@
         ],
         "region": "es"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "643054b1fc3be59477853717-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "es"
+      },
       "5f0ff262d71dcb00449ec018": {
         "id": "643054b1fc3be59477853717-5f0ff262d71dcb00449ec018",
         "slug": "judge-nosey",
@@ -32951,6 +33198,19 @@
         "logo": "https://provider-static.plex.tv/2/epg/channels/logos/gracenote/280e5bc9b7e116f901b3258fea16c453.png",
         "callSign": "TBRCSTR",
         "key": "/library/parts/643054b1fc3be59477853717-5efe1de6e0b3f5003f5d9f88.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "es"
+      },
+      "6b058defe15be785f72934c6": {
+        "id": "643054b1fc3be59477853717-6b058defe15be785f72934c6",
+        "slug": "wedotv-cars-3",
+        "gridKey": "6b058defe15be785f72934c6",
+        "name": "Wedotv Cars",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png",
+        "callSign": "",
+        "key": "/library/parts/643054b1fc3be59477853717-6b058defe15be785f72934c6.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -33614,6 +33874,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png",
         "callSign": "",
         "key": "/library/parts/643054b1fc3be59477853717-67a1a8ef2358ef4dd5c3018e.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "es"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -35792,6 +36065,19 @@
         ],
         "region": "fr"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "fr"
+      },
       "60db63d29ec966002c9ea6f0": {
         "id": "6430aa45fc3be5947780904e-60db63d29ec966002c9ea6f0",
         "slug": "made-in-hollywood-2",
@@ -36138,6 +36424,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/8923b01d-352d-4437-acd1-7c507f918ff0/DriveTv_Logo_1500x1000_Light.png",
         "callSign": "",
         "key": "/library/parts/6430aa45fc3be5947780904e-69a1faf70f8d297b3f6ac0ec.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "fr"
+      },
+      "6b058f5ae15be785f72934c8": {
+        "id": "6430aa45fc3be5947780904e-6b058f5ae15be785f72934c8",
+        "slug": "wedotv-cars-4",
+        "gridKey": "6b058f5ae15be785f72934c8",
+        "name": "Wedotv Cars",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/f588080a-33fa-474e-985b-a78cf8ac04c3/wedocars_red_white_logo.png",
+        "callSign": "",
+        "key": "/library/parts/6430aa45fc3be5947780904e-6b058f5ae15be785f72934c8.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -36582,6 +36881,19 @@
         "key": "/library/parts/6430aa45fc3be5947780904e-69a529f77c245b3390e8a4de.m3u8",
         "genres": [
           "Kids & Family"
+        ],
+        "region": "fr"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "6430aa45fc3be5947780904e-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/6430aa45fc3be5947780904e-63c75ae68da49c3e117b7fb5.m3u8",
+        "genres": [
+          "En Español"
         ],
         "region": "fr"
       },
@@ -38992,6 +39304,19 @@
         ],
         "region": "de"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "de"
+      },
       "67d9a3d663c5439aeaf61305": {
         "id": "635177ecff6cd5445d7f9b0b-67d9a3d663c5439aeaf61305",
         "slug": "the-bold-and-the-beautiful",
@@ -39338,6 +39663,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/89caa2e7-6ee8-44a1-b39f-6536109cd026/Channel_Logo_FarmlandTV_White_-_Kristina_HeilmannRDX.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-690cdc61718f73527d832925.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "de"
+      },
+      "6b058c5de15be785f72934c4": {
+        "id": "635177ecff6cd5445d7f9b0b-6b058c5de15be785f72934c4",
+        "slug": "wedotv-cars-2",
+        "gridKey": "6b058c5de15be785f72934c4",
+        "name": "Wedotv Cars",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/148ea84e-913b-4240-af5f-9cab071a5f27/wedocars_red_white_logo.png",
+        "callSign": "",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-6b058c5de15be785f72934c4.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
@@ -39808,6 +40146,19 @@
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-69a529f77c245b3390e8a4de.m3u8",
         "genres": [
           "Kids & Family"
+        ],
+        "region": "de"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "635177ecff6cd5445d7f9b0b-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-63c75ae68da49c3e117b7fb5.m3u8",
+        "genres": [
+          "En Español"
         ],
         "region": "de"
       },
@@ -42270,6 +42621,19 @@
         ],
         "region": "br"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "br"
+      },
       "60db63d29ec966002c9ea6f0": {
         "id": "646546f35db8ada4c8edd7e5-60db63d29ec966002c9ea6f0",
         "slug": "made-in-hollywood-2",
@@ -43162,6 +43526,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/88e0bf85-8b11-4d7d-b67f-5ad11e972b06/Billboard-Espanol-TV_Logo_W.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-6a3c2c8c14e447db7984cc3a.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "br"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "646546f35db8ada4c8edd7e5-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/646546f35db8ada4c8edd7e5-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -44989,6 +45366,19 @@
         ],
         "region": "in"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "698f7631338300003d436270-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/698f7631338300003d436270-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "in"
+      },
       "6582a1316b91be4547aa153c": {
         "id": "698f7631338300003d436270-6582a1316b91be4547aa153c",
         "slug": "hot-ones-2",
@@ -45740,6 +46130,19 @@
         "key": "/library/parts/698f7631338300003d436270-6164a963766ab4f9f57e81b1.m3u8",
         "genres": [
           "Kids & Family"
+        ],
+        "region": "in"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "698f7631338300003d436270-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/698f7631338300003d436270-63c75ae68da49c3e117b7fb5.m3u8",
+        "genres": [
+          "En Español"
         ],
         "region": "in"
       },
@@ -47422,6 +47825,19 @@
         ],
         "region": "jp"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "jp"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -48119,6 +48535,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "jp"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -49673,6 +50102,19 @@
         ],
         "region": "kr"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "kr"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -50370,6 +50812,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "kr"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -52470,6 +52925,19 @@
         ],
         "region": "se"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "se"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -53440,6 +53908,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "se"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -55397,6 +55878,19 @@
         ],
         "region": "nl"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "nl"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -56315,6 +56809,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "nl"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -58597,6 +59104,19 @@
         ],
         "region": "no"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "no"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -59567,6 +60087,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "no"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -61745,6 +62278,19 @@
         ],
         "region": "fi"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "fi"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -62702,6 +63248,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "fi"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -64919,6 +65478,19 @@
         ],
         "region": "dk"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "dk"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -65889,6 +66461,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "dk"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
@@ -67794,6 +68379,19 @@
         ],
         "region": "is"
       },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-5fc705d7598c41002da3d4dc.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "is"
+      },
       "61d738b5a7b7c7f703418514": {
         "id": "5e20b730f2f8d5003d739db7-61d738b5a7b7c7f703418514",
         "slug": "trailers-from-hell",
@@ -68686,6 +69284,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/51402fbd-48ad-4307-a1be-a60c692684f6/Logotipo_C4_En_Alerta_1500x1000_for_dark_backgrounds_-_James_Stowe.png",
         "callSign": "",
         "key": "/library/parts/5e20b730f2f8d5003d739db7-65b1568052aa31b8f64da064.m3u8",
+        "genres": [
+          "En Español"
+        ],
+        "region": "is"
+      },
+      "63c75ae68da49c3e117b7fb5": {
+        "id": "5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5",
+        "slug": "daystar-espanol",
+        "gridKey": "63c75ae68da49c3e117b7fb5",
+        "name": "Daystar Español",
+        "logo": "https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",
+        "callSign": "DSTRESP",
+        "key": "/library/parts/5e20b730f2f8d5003d739db7-63c75ae68da49c3e117b7fb5.m3u8",
         "genres": [
           "En Español"
         ],
