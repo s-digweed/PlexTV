@@ -1,4 +1,4 @@
-Plex VPN-free direct links  (2026-12-04 22:37 UTC)
+Plex VPN-free direct links  (2026-12-05 02:56 UTC)
 Channels checked: 1420   VPN-free: 885   Still Plex link (VPN needed): 535
 
   direct (cached)              885
