@@ -1,8 +1,8 @@
-Plex VPN-free direct links  (2026-12-08 04:29 UTC)
-Channels checked: 1420   VPN-free: 885   Still Plex link (VPN needed): 535
+Plex VPN-free direct links  (2026-12-08 10:58 UTC)
+Channels checked: 1420   VPN-free: 884   Still Plex link (VPN needed): 536
 
   direct (cached)              884
-  other host                   383
+  other host                   384
   amagi-guess-failed           72
   plex-504                     58
   plex-404                     12
@@ -10,7 +10,6 @@ Channels checked: 1420   VPN-free: 885   Still Plex link (VPN needed): 535
   plex-500                     2
   geo-blocked-host             1
   plex-400                     1
-  direct (new)                 1
   variant-401                  1
 
 Non-Amagi video hosts (candidates for future support):
@@ -19,8 +18,9 @@ Non-Amagi video hosts (candidates for future support):
   cfvod.kaltura.com                                            9
   cdn.pegasus.funkechannels.de                                 5
   content.galxy.tv                                             2
-  9e2698fd.wurl.com                                            1
+  o300801-mp-lura-live.fsy.nfl.com                             2
   67923b26.wurl.com                                            1
+  9e2698fd.wurl.com                                            1
   ca888b2b.wurl.com                                            1
   fa942f77.wurl.com                                            1
   a25cabe4.wurl.com                                            1
@@ -53,7 +53,6 @@ Non-Amagi video hosts (candidates for future support):
   c8358772.wurl.com                                            1
   6dce95a7.wurl.com                                            1
   42ad62be.wurl.com                                            1
-  8d9adf64.wurl.com                                            1
 
 Example segment URLs (for working out new patterns):
   [live-content-cf.xumo.com]
@@ -79,6 +78,9 @@ Example segment URLs (for working out new patterns):
   [content.galxy.tv]
     Dungeon TV: https://content.galxy.tv/03f05a389ff1455786830664508dd47d/a/D000001B4.ts
     Watch it Kid: https://content.galxy.tv/f92c097bdb09494d85e7e0c89a2318af/a/D000000A9.ts
+  [o300801-mp-lura-live.fsy.nfl.com]
+    NFL Channel: https://o300801-mp-lura-live.fsy.nfl.com/live/ephemeral/OXv89aVdX9DrsQVs6m8fE8kX0lmZB351/dc1_intl_main_plex_intl/3128k/I4iCcwUm4A0/179993/segment_179993754.ts?token=1796730984_8e03797c27ac205accd9ad8597e15d9b4296b464  || tried 403x16
+    NFL Channel: https://o300801-mp-lura-live.fsy.nfl.com/live/ephemeral/4Z9nGq8j6ED7UWRs23QIO50bylw1za3X/dc1_intl_2_plex_intl/3128k/CajYIxhWJmd/179986/segment_179986773.ts?token=1796689052_43969f030d080f7006f4b13cc20ccb37d7d297d0  || tried 403x16
   [22472f78.wurl.com]
     The Pet Collective: https://22472f78.wurl.com/dist/wurl/174/hls/master/playlist_1280x720_225522__269940.ts  || tried 403x16
   [224a4259.wurl.com]
@@ -95,5 +97,3 @@ Example segment URLs (for working out new patterns):
     Ice Road Truckers: https://23e952ae.wurl.com/ppc-aenetworks_iceroadtruckers_2-NZDT-wfo-2-87413967/playlist_512k_20261207T051707_794857.ts  || tried 403x5
   [2473296b.wurl.com]
     FIFA+: https://2473296b.wurl.com/ppc-sysdata_s_p_a_fifa_8-UTC-wfo-0-ef71a23b/playlist_192k_20261207T230304_789237.ts  || tried 403x5
-  [24b89cbd.wurl.com]
-    Ice Road Truckers: https://24b89cbd.wurl.com/ppc-aenetworks_iceroadtruckers_2-NZDT-wfo-2-87413967/playlist_512k_20261207T051908_794878.ts  || tried 403x5
