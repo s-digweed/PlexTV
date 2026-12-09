@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:33:52.031943+00:00",
+  "generated": "2026-12-09T20:19:13.437874+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -17751,19 +17751,6 @@
         ],
         "region": "gb"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "64305451fc3be5947773c339-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/64305451fc3be5947773c339-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "gb"
-      },
       "6aa776a1fc710687a8b4db41": {
         "id": "64305451fc3be5947773c339-6aa776a1fc710687a8b4db41",
         "slug": "q-with-tom-power",
@@ -17850,6 +17837,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/64305451fc3be5947773c339-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "gb"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "64305451fc3be5947773c339-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/64305451fc3be5947773c339-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -21939,19 +21939,6 @@
         ],
         "region": "au"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "697140a85d851f5e69414688-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/697140a85d851f5e69414688-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "au"
-      },
       "6aa776a1fc710687a8b4db41": {
         "id": "697140a85d851f5e69414688-6aa776a1fc710687a8b4db41",
         "slug": "q-with-tom-power",
@@ -22012,6 +21999,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/697140a85d851f5e69414688-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "au"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "697140a85d851f5e69414688-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/697140a85d851f5e69414688-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -32800,19 +32800,6 @@
         ],
         "region": "es"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "643054b1fc3be59477853717-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "es"
-      },
       "5f0ff262d71dcb00449ec018": {
         "id": "643054b1fc3be59477853717-5f0ff262d71dcb00449ec018",
         "slug": "judge-nosey",
@@ -32834,6 +32821,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/643054b1fc3be59477853717-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "es"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "643054b1fc3be59477853717-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -36065,19 +36065,6 @@
         ],
         "region": "fr"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "fr"
-      },
       "60db63d29ec966002c9ea6f0": {
         "id": "6430aa45fc3be5947780904e-60db63d29ec966002c9ea6f0",
         "slug": "made-in-hollywood-2",
@@ -36125,6 +36112,19 @@
         "logo": "https://provider-static.plex.tv/7/epg/channels/logos/gracenote/7c58aad36639018b2b88c6ef55abf98a.png",
         "callSign": "DOGWHSP",
         "key": "/library/parts/6430aa45fc3be5947780904e-652a8b001b5c74bc83cf727c.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "fr"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/6430aa45fc3be5947780904e-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -39304,19 +39304,6 @@
         ],
         "region": "de"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "de"
-      },
       "67d9a3d663c5439aeaf61305": {
         "id": "635177ecff6cd5445d7f9b0b-67d9a3d663c5439aeaf61305",
         "slug": "the-bold-and-the-beautiful",
@@ -39377,6 +39364,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/635177ecff6cd5445d7f9b0b-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "de"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/635177ecff6cd5445d7f9b0b-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -42621,19 +42621,6 @@
         ],
         "region": "br"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "br"
-      },
       "60db63d29ec966002c9ea6f0": {
         "id": "646546f35db8ada4c8edd7e5-60db63d29ec966002c9ea6f0",
         "slug": "made-in-hollywood-2",
@@ -42642,6 +42629,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-60db63d29ec966002c9ea6f0.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "br"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/646546f35db8ada4c8edd7e5-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
@@ -45366,19 +45366,6 @@
         ],
         "region": "in"
       },
-      "5fc705d7598c41002da3d4dc": {
-        "id": "698f7631338300003d436270-5fc705d7598c41002da3d4dc",
-        "slug": "daystar-television-network",
-        "gridKey": "5fc705d7598c41002da3d4dc",
-        "name": "Daystar Television Network",
-        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
-        "callSign": "DYSTR",
-        "key": "/library/parts/698f7631338300003d436270-5fc705d7598c41002da3d4dc.m3u8",
-        "genres": [
-          "Daytime TV & Games"
-        ],
-        "region": "in"
-      },
       "6582a1316b91be4547aa153c": {
         "id": "698f7631338300003d436270-6582a1316b91be4547aa153c",
         "slug": "hot-ones-2",
@@ -45426,6 +45413,19 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png",
         "callSign": "",
         "key": "/library/parts/698f7631338300003d436270-61d738b5a7b7c7f703418514.m3u8",
+        "genres": [
+          "Daytime TV & Games"
+        ],
+        "region": "in"
+      },
+      "5fc705d7598c41002da3d4dc": {
+        "id": "698f7631338300003d436270-5fc705d7598c41002da3d4dc",
+        "slug": "daystar-television-network",
+        "gridKey": "5fc705d7598c41002da3d4dc",
+        "name": "Daystar Television Network",
+        "logo": "https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",
+        "callSign": "DYSTR",
+        "key": "/library/parts/698f7631338300003d436270-5fc705d7598c41002da3d4dc.m3u8",
         "genres": [
           "Daytime TV & Games"
         ],
