@@ -1,4 +1,4 @@
-Plex VPN-free direct links  (2026-12-09 01:22 UTC)
+Plex VPN-free direct links  (2026-12-09 11:24 UTC)
 Channels checked: 1420   VPN-free: 884   Still Plex link (VPN needed): 536
 
   direct (cached)              884
@@ -19,10 +19,10 @@ Non-Amagi video hosts (candidates for future support):
   cfvod.kaltura.com                                            7
   cdn.pegasus.funkechannels.de                                 5
   ov-static.otteravision.com                                   2
-  o300801-mp-lura-live.fsy.nfl.com                             2
   content.galxy.tv                                             2
-  9e2698fd.wurl.com                                            1
+  o300801-mp-lura-live.fsy.nfl.com                             2
   67923b26.wurl.com                                            1
+  9e2698fd.wurl.com                                            1
   ca888b2b.wurl.com                                            1
   fa942f77.wurl.com                                            1
   a25cabe4.wurl.com                                            1
@@ -86,7 +86,7 @@ Example segment URLs (for working out new patterns):
     Dungeon TV: https://content.galxy.tv/fcfbb437843549628a607011faae8843/a/D0000009F.ts
     Watch it Kid: https://content.galxy.tv/2244d6348cff424d82eb1c5abd1ae1ab/a/D00000052.ts
   [o300801-mp-lura-live.fsy.nfl.com]
-    NFL Channel: https://o300801-mp-lura-live.fsy.nfl.com/live/ephemeral/OXv89aVdX9DrsQVs6m8fE8kX0lmZB351/dc1_intl_main_plex_intl/3128k/I4iCcwUm4A0/179993/segment_179993754.ts?token=1796730984_8e03797c27ac205accd9ad8597e15d9b4296b464  || tried 403x16
+    NFL Channel: https://o300801-mp-lura-live.fsy.nfl.com/live/ephemeral/OXv89aVdX9DrsQVs6m8fE8kX0lmZB351/dc1_intl_main_plex_intl/3128k/I4iCcwUm4A0/180008/segment_180008617.ts?token=1796818961_7c865ddb27ff63f594d833ac129165b63455750e  || tried 403x16
     NFL Channel: https://o300801-mp-lura-live.fsy.nfl.com/live/ephemeral/4Z9nGq8j6ED7UWRs23QIO50bylw1za3X/dc1_intl_2_plex_intl/3128k/CajYIxhWJmd/180001/segment_180001591.ts?token=1796776966_2d997f8cc12233dfd440cf9262ba8d63acf7b730  || tried 403x16
   [ov-static.otteravision.com]
     KidsFlix: https://ov-static.otteravision.com/scte_v3/viva/689/viva_ad_slate_689_720_low/00000/viva_ad_slate_689_720_low_00007.ts  || tried 403x15,vodx1
