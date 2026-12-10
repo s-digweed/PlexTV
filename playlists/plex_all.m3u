@@ -343,6 +343,8 @@ https://linear-859.frequency.stream/dist/plex/859/hls/master/playlist.m3u8
 https://amg00276-amg00276c11-plex-us-3406.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-652a8b001b5c74bc83cf727c-us" tvg-id="652a8b001b5c74bc83cf727c" tvg-name="Dog Whisperer" tvg-logo="https://provider-static.plex.tv/7/epg/channels/logos/gracenote/7c58aad36639018b2b88c6ef55abf98a.png" group-title="United States",Dog Whisperer
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-652a8b001b5c74bc83cf727c.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
+#EXTINF:-1 channel-id="plex-6b05af8966e9de778601dbae-us" tvg-id="6b05af8966e9de778601dbae" tvg-name="Dogs Behaving Very Badly" tvg-logo="https://provider-static.plex.tv/epg/cms/production/50bae5f3-8f97-4dd1-97c2-52c639305b36/Dogs_Behaving_Very_Badly_channel_logo_4c_1500x1000.png" group-title="United States",Dogs Behaving Very Badly
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b05af8966e9de778601dbae.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-635847d0d3a668f1cafc1f9d-us" tvg-id="635847d0d3a668f1cafc1f9d" tvg-name="Don't Tell The Bride" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd9af438-b087-47c9-bd15-d7900fffb640/Plex_LogoWhite_-_Simon_Tuquabo.png" group-title="United States",Don't Tell The Bride
 https://amg00426-littledotstudio-donttellbride-plex-21080.amagi.tv/playlist/amg00426-littledotstudio-donttellbride-plex/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5efe1de8e0b3f5003f5d9f91-us" tvg-id="5efe1de8e0b3f5003f5d9f91" tvg-name="Dove" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/469642f061a28ac48bda96a68cac8029.png" group-title="United States",Dove
@@ -683,6 +685,16 @@ https://amg00276-amg00276c26-plex-us-7068.playouts.now.amagi.tv/playlist/amg0027
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-629fe4b201a732f05bf65a79-us" tvg-id="629fe4b201a732f05bf65a79" tvg-name="Local Now Los Angeles" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d93522dc-8d79-440d-8f14-c8f1a93393ea/LN_LosAngeles_logo_dark.png" group-title="United States",Local Now Los Angeles
 https://catram-packager-018.nextologies.com/6382dce7bdc0a0da/cfcdd58ca01e6ce9/b4b88b6078603f45/cfcdd58ca01e6ce92500/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b1850ed49bc70a6ef3f8333-us" tvg-id="6b1850ed49bc70a6ef3f8333" tvg-name="Locked On College Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c5b52de7-d541-4fc4-9080-95dd2a1bc23a/CS-KO_-_Ross_JacksonWHITERDX.png" group-title="United States",Locked On College Sports
+https://linear-713.frequency.stream/mt/plex/713/hls/master/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b1853cf49bc70a6ef3f8339-us" tvg-id="6b1853cf49bc70a6ef3f8339" tvg-name="Locked On MLB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/669249dd-11ac-40d6-8721-5d48feab35c5/MLB-Logo_-_Ross_Jackson_color_whte_textRDX.png" group-title="United States",Locked On MLB
+https://linear-631.frequency.stream/mt/plex/631/hls/master/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b1855a049bc70a6ef3f833c-us" tvg-id="6b1855a049bc70a6ef3f833c" tvg-name="Locked On NBA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/43272d2e-0aa6-40b9-9289-412cc18a11e4/NBA-Logo_-_Ross_Jackson_color_whiteRDX.png" group-title="United States",Locked On NBA
+https://linear-628.frequency.stream/mt/plex/628/hls/master/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b18590649bc70a6ef3f8342-us" tvg-id="6b18590649bc70a6ef3f8342" tvg-name="Locked On SEC" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e2da4e9e-7426-426f-9946-93843f245c14/SEC-Logo_-_Ross_JacksonWhte_colorRDX.png" group-title="United States",Locked On SEC
+https://linear-629.frequency.stream/mt/plex/629/hls/master/playlist.m3u8
+#EXTINF:-1 channel-id="plex-6b184f8e49bc70a6ef3f8331-us" tvg-id="6b184f8e49bc70a6ef3f8331" tvg-name="Locked On Sports Today" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ddd17ccb-a4bc-4a32-9d56-6d78d986fc6a/LOST-Logo_Full_-_Ross_Jackson_ColorTDFC.png" group-title="United States",Locked On Sports Today
+https://linear-722.frequency.stream/mt/plex/722/hls/master/playlist.m3u8
 #EXTINF:-1 channel-id="plex-628ea9fcffe4cec6361f5310-us" tvg-id="628ea9fcffe4cec6361f5310" tvg-name="LOL! Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ccac86b4-f8b8-445a-89ce-1b79927b857c/1500_x_1000_Color_Logo_PLEX.png" group-title="United States",LOL! Network
 https://amg00375-amg00375c14-plex-us-9820.playouts.now.amagi.tv/playlist/amg00375-fusemediafast-lolnetwork10min-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6196c9241d310bf925e02616-us" tvg-id="6196c9241d310bf925e02616" tvg-name="Lone Star" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="United States",Lone Star
@@ -3349,6 +3361,8 @@ https://wtfn-lifedownunder-1-eu.plex.wurl.tv/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-666e1bc2d91d13cb4c8cbb6f.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69aed50e4f342aa128c21aca-au" tvg-id="69aed50e4f342aa128c21aca" tvg-name="Little Women: LA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c77d6d2a-c49e-4634-b1f7-8ca4ea50d7c7/Little_Women_LA_Logo_STACKED_WHT_COLORRDX.png" group-title="Australia",Little Women: LA
 https://amg26277-amg26277c4-plex-international-11576.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-69ae550d4f342aa128c21ac6-au" tvg-id="69ae550d4f342aa128c21ac6" tvg-name="Live PD Presents" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b4d8729-0474-49a1-84a0-e3cf36804ce3/Live_PD_Presents_Channel_Logo_All_White_RDX__1_.png" group-title="Australia",Live PD Presents
+https://amg26277-amg26277c11-plex-international-11575.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6196c9241d310bf925e02616-au" tvg-id="6196c9241d310bf925e02616" tvg-name="Lone Star" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="Australia",Lone Star
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-6196c9241d310bf925e02616.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-67a1a8ef2358ef4dd5c3018e-au" tvg-id="67a1a8ef2358ef4dd5c3018e" tvg-name="Lucha Plus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png" group-title="Australia",Lucha Plus
@@ -3929,6 +3943,8 @@ https://wtfn-lifedownunder-1-eu.plex.wurl.tv/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-666e1bc2d91d13cb4c8cbb6f.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69aed50e4f342aa128c21aca-nz" tvg-id="69aed50e4f342aa128c21aca" tvg-name="Little Women: LA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c77d6d2a-c49e-4634-b1f7-8ca4ea50d7c7/Little_Women_LA_Logo_STACKED_WHT_COLORRDX.png" group-title="New Zealand",Little Women: LA
 https://amg26277-amg26277c4-plex-international-11576.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-69ae550d4f342aa128c21ac6-nz" tvg-id="69ae550d4f342aa128c21ac6" tvg-name="Live PD Presents" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b4d8729-0474-49a1-84a0-e3cf36804ce3/Live_PD_Presents_Channel_Logo_All_White_RDX__1_.png" group-title="New Zealand",Live PD Presents
+https://amg26277-amg26277c11-plex-international-11575.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6196c9241d310bf925e02616-nz" tvg-id="6196c9241d310bf925e02616" tvg-name="Lone Star" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="New Zealand",Lone Star
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6196c9241d310bf925e02616.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-67a1a8ef2358ef4dd5c3018e-nz" tvg-id="67a1a8ef2358ef4dd5c3018e" tvg-name="Lucha Plus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png" group-title="New Zealand",Lucha Plus

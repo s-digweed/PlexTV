@@ -265,6 +265,8 @@ https://wtfn-lifedownunder-1-eu.plex.wurl.tv/playlist.m3u8
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-666e1bc2d91d13cb4c8cbb6f.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-69aed50e4f342aa128c21aca" tvg-id="69aed50e4f342aa128c21aca" tvg-name="Little Women: LA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c77d6d2a-c49e-4634-b1f7-8ca4ea50d7c7/Little_Women_LA_Logo_STACKED_WHT_COLORRDX.png" group-title="Reality",Little Women: LA
 https://amg26277-amg26277c4-plex-international-11576.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 channel-id="plex-69ae550d4f342aa128c21ac6" tvg-id="69ae550d4f342aa128c21ac6" tvg-name="Live PD Presents" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b4d8729-0474-49a1-84a0-e3cf36804ce3/Live_PD_Presents_Channel_Logo_All_White_RDX__1_.png" group-title="True Crime",Live PD Presents
+https://amg26277-amg26277c11-plex-international-11575.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6196c9241d310bf925e02616" tvg-id="6196c9241d310bf925e02616" tvg-name="Lone Star" tvg-logo="https://provider-static.plex.tv/1/epg/channels/logos/gracenote/1d8c9bf417f3e12668fecafc25fc8f72.png" group-title="Classics",Lone Star
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6196c9241d310bf925e02616.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
 #EXTINF:-1 channel-id="plex-67a1a8ef2358ef4dd5c3018e" tvg-id="67a1a8ef2358ef4dd5c3018e" tvg-name="Lucha Plus" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e8b87f4f-ebc1-4996-b732-b70118521f61/Plex_Channel_Logo_Color_-_Juan_Miguel_Bassalik_WHT_TEXT.png" group-title="En Español",Lucha Plus
