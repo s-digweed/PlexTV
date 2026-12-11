@@ -1,11 +1,10 @@
-Plex VPN-free direct links  (2026-12-10 22:49 UTC)
-Channels checked: 1427   VPN-free: 890   Still Plex link (VPN needed): 537
+Plex VPN-free direct links  (2026-12-11 00:21 UTC)
+Channels checked: 1427   VPN-free: 734   Still Plex link (VPN needed): 693
 
-  direct (cached)              884
-  other host                   442
-  amagi-guess-failed           72
+  direct (cached)              734
+  other host                   444
+  amagi-guess-failed           226
   plex-404                     12
-  direct (new)                 6
   plex-403                     5
   plex-500                     3
   geo-blocked-host             1
@@ -55,14 +54,14 @@ Non-Amagi video hosts (candidates for future support):
   6dce95a7.wurl.com                                            1
 
 Example segment URLs (for working out new patterns):
+  [amagi-guess-failed]
+    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/ab5178ff-f42f-11f1-ae89-46917ea3b5a1/426x240_511680?bcn=1&ca=0&cid=SW-17160_WILKOS_052113_Final_N2&dur=6.006000&media_type=C&redirect_url=h  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/ac1f3a65-f42f-11f1-98fa-8efc19c878d3/426x240_511680?bcn=1&ca=0&cid=MA-2347_WB_JudgeMathis_YR23_Ep23054_2997df_1080i_2ch_eng_JN&dur=6.006000  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Electric Now: https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n1/beacon/amg01705-amg01705c1-amgplt0020/79540046-f4f8-11f1-9337-c622b0a13ac4/426x240_511680?bcn=1&ca=0&cid=TheLibrariansTheNextChapter_Ep108_AndtheHangoverfromHell_Stereo&dur=6.00  || tried: 403 https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01705-amg01705c1-amgplt0020/playlist.m3u8 ; 403 https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
   [live-content-cf.xumo.com]
     Wu Tang Collection: https://live-content-cf.xumo.com/2185/content/XM0NYCKJND6C70/22598569/0_821.ts
     Fifth Gear (UK): https://live-content-cf.xumo.com/3867/content/XM0H8YFLK3N1AM/24889785/0_161.ts
     FilmRise Películas Gratis: https://live-content-cf.xumo.com/260/content/XM01AZ6ZOWDMUI/27364394/0_762.ts
-  [amagi-guess-failed]
-    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/ab5178ff-f42f-11f1-ae89-46917ea3b5a1/426x240_511680?bcn=1&ca=0&cid=SW-17160_WILKOS_052113_Final_N2&dur=6.006000&media_type=C&redirect_url=h  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/ac1f3a65-f42f-11f1-98fa-8efc19c878d3/426x240_511680?bcn=1&ca=0&cid=MA-2347_WB_JudgeMathis_YR23_Ep23054_2997df_1080i_2ch_eng_JN&dur=6.006000  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Nosey Escándalos: https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n2/beacon/amg00514-amg00514c13-amgplt0020/d6bb86a6-f42f-11f1-bf17-26b9acf34a96/1920x1080_4870800?bcn=1&ca=0&cid=MS-1793_MAURY_042913_es-la_BURN_SUB_B5A732&dur=6.006000&media_type=  || tried: 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c13-amgplt0020/playlist.m3u8 ; 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
   [live-content.cdn.xumo.com]
     Beyblade: https://live-content.cdn.xumo.com/2071/content/XM0RW12N29IRBB/24097376/0_107.ts
     Highway to Heaven: https://live-content.cdn.xumo.com/149/content/XM0VL21NTUGTMS/23760606/0_015.ts
