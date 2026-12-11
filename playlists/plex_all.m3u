@@ -612,7 +612,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63c97610187b
 #EXTINF:-1 channel-id="plex-64a355697d24564fba37bab8-us" tvg-id="64a355697d24564fba37bab8" tvg-name="Ideas En 5 Minutos" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfe80db0-76d2-4437-bae4-470236b57cfb/1500x1000_dark_-_Irina_Larionova.png" group-title="United States",Ideas En 5 Minutos
 https://amg02051-soulpublishing-amg02051c3-plex-us-694.playouts.now.amagi.tv/playlist/amg02051-admecyltd-5minutecraftsspanish-plexus/playlist.m3u8
 #EXTINF:-1 channel-id="plex-5fc705eb052f6f002ef46057-us" tvg-id="5fc705eb052f6f002ef46057" tvg-name="IFC Films Picks" tvg-logo="https://provider-static.plex.tv/9/epg/channels/logos/gracenote/956bc5f750ddad6a83cc2411a447a984.png" group-title="United States",IFC Films Picks
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705eb052f6f002ef46057.m3u8?X-Plex-Token=c1Zwft1FT1AiHf2stzrn
+https://amc-ifc-films-picks-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6308fa9c0417b7074a4ad959-us" tvg-id="6308fa9c0417b7074a4ad959" tvg-name="Impossible - Quiz Show" tvg-logo="https://provider-static.plex.tv/epg/cms/production/953d835b-1761-4106-8a1f-b8c18894009a/PLEX_IMPOSSIBLE_Logo_Light_1500X1000.png" group-title="United States",Impossible - Quiz Show
 https://bbc-impossible-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 channel-id="plex-6876f8e2e50e77c59c8940c0-us" tvg-id="6876f8e2e50e77c59c8940c0" tvg-name="In The Heat Of The Night by MGM" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5124527a-f21e-4f9a-b43a-6275fbf1aae3/ITHOTN_logo_dark_-_Carl_HoffelderRDX.png" group-title="United States",In The Heat Of The Night by MGM
