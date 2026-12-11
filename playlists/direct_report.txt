@@ -1,4 +1,4 @@
-Plex VPN-free direct links  (2026-12-11 12:19 UTC)
+Plex VPN-free direct links  (2026-12-11 13:49 UTC)
 Channels checked: 1427   VPN-free: 735   Still Plex link (VPN needed): 692
 
   direct (cached)              735
@@ -18,7 +18,7 @@ Non-Amagi video hosts (candidates for future support):
   cfvod.kaltura.com                                            9
   hls-beacons-eu.xumo.com                                      7
   cdn.pegasus.funkechannels.de                                 5
-  o300801-mp-lura-live.akamaized.net                           2
+  o300801-mp-lura-live.akamaized.net                           3
   content.galxy.tv                                             2
   9e2698fd.wurl.com                                            1
   67923b26.wurl.com                                            1
@@ -82,12 +82,13 @@ Example segment URLs (for working out new patterns):
     Schlosshotel Orth: https://cdn.pegasus.funkechannels.de/01a0aad2-6fcf-74d8-baae-a95542039679/hls/720p/segment_00015.ts?sessionId=c60adc6f-efb7-4408-9863-da967b610cf7&platformChannelId=01a0675c-cf67-720a-9222-b794f9a31ac3&channelId=01a06682-2d89-786d-ae9d-d003a6a14f48&c  || tried 404x12,vodx1
     Vier Frauen und ein Todesfall: https://cdn.pegasus.funkechannels.de/01a0a5ca-1b35-7015-8314-4fd6c9a32cd9/hls/720p/segment_00392.ts?sessionId=9eabc9da-03f5-443d-ac84-808a8f4e0372&platformChannelId=01a0675d-a628-79e6-ad2b-288252e337ca&channelId=01a0669d-d2b5-7d50-8705-9418f5c9ae0e&c  || tried 404x12,vodx1
     Abschnitt 40 / GSG 9: https://cdn.pegasus.funkechannels.de/01a1102b-cf15-7258-b93c-bfd25bf07d5d/hls/720p/segment_00340.ts?sessionId=1cae5d6e-0805-4bf4-9da8-bad318f72ab8&platformChannelId=01a0591c-0141-7089-b119-dca917e180ac&channelId=01a0488d-9b8e-7428-a139-353f84540274&c  || tried 404x12,vodx1
+  [o300801-mp-lura-live.akamaized.net]
+    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/aV6qRMoj01gysw3sKomhM3VvbLkpEAG2/nfldigital1_plex/3128k/T2HF7oUANEW/180020/segment_180020704.ts?hdntl=exp=1796957268~acl=/*~hmac=1e96c59713ecd7777e213f28b34345f6ca1814241abcc6f952ef5061b9c7aeb  || tried 404x16
+    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/OXv89aVdX9DrsQVs6m8fE8kX0lmZB351/dc1_intl_main_plex_intl/3128k/I4iCcwUm4A0/180039/segment_180039233.ts?hdntl=exp=1797000468~acl=/*~hmac=be17c7c139df298d9e0f38dc82e1dd2cc3fe56ace3ff47e3c347bf84  || tried 404x16
+    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/4Z9nGq8j6ED7UWRs23QIO50bylw1za3X/dc1_intl_2_plex_intl/3128k/CajYIxhWJmd/180032/segment_180032040.ts?hdntl=exp=1796957763~acl=/*~hmac=2aa3960da06ce43b0a30a2d4a8f374ba9db795f85ea5d9a7c578033a485  || tried 404x16
   [content.galxy.tv]
     Dungeon TV: https://content.galxy.tv/82857bef87124c8fb74be8d229c883a9/a/D000001AF.ts
     Watch it Kid: https://content.galxy.tv/d4536b86d70e48509267c1b65fb67eb8/a/D0000009F.ts
-  [o300801-mp-lura-live.akamaized.net]
-    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/aV6qRMoj01gysw3sKomhM3VvbLkpEAG2/nfldigital1_plex/3128k/T2HF7oUANEW/180020/segment_180020704.ts?hdntl=exp=1796957268~acl=/*~hmac=1e96c59713ecd7777e213f28b34345f6ca1814241abcc6f952ef5061b9c7aeb  || tried 404x16
-    NFL Channel: https://o300801-mp-lura-live.akamaized.net/live/ephemeral/4Z9nGq8j6ED7UWRs23QIO50bylw1za3X/dc1_intl_2_plex_intl/3128k/CajYIxhWJmd/180032/segment_180032040.ts?hdntl=exp=1796957763~acl=/*~hmac=2aa3960da06ce43b0a30a2d4a8f374ba9db795f85ea5d9a7c578033a485  || tried 404x16
   [22472f78.wurl.com]
     The Pet Collective: https://22472f78.wurl.com/dist/wurl/174/hls/master/playlist_1280x720_015028__316546.ts  || tried 403x16
   [224a4259.wurl.com]
