@@ -1,9 +1,10 @@
-Plex VPN-free direct links  (2026-12-11 22:49 UTC)
-Channels checked: 1427   VPN-free: 735   Still Plex link (VPN needed): 692
+Plex VPN-free direct links  (2026-12-12 00:21 UTC)
+Channels checked: 1427   VPN-free: 890   Still Plex link (VPN needed): 537
 
   direct (cached)              735
-  other host                   443
-  amagi-guess-failed           226
+  other host                   441
+  direct (new)                 155
+  amagi-guess-failed           73
   plex-404                     12
   plex-403                     5
   plex-500                     3
@@ -20,8 +21,8 @@ Non-Amagi video hosts (candidates for future support):
   cdn.pegasus.funkechannels.de                                 5
   o300801-mp-lura-live.akamaized.net                           3
   content.galxy.tv                                             2
-  67923b26.wurl.com                                            1
   9e2698fd.wurl.com                                            1
+  67923b26.wurl.com                                            1
   ca888b2b.wurl.com                                            1
   fa942f77.wurl.com                                            1
   a25cabe4.wurl.com                                            1
@@ -54,14 +55,14 @@ Non-Amagi video hosts (candidates for future support):
   42ad62be.wurl.com                                            1
 
 Example segment URLs (for working out new patterns):
-  [amagi-guess-failed]
-    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/62aa3cc9-f505-11f1-a1f1-0e4fe794badd/426x240_511680?bcn=1&ca=0&cid=JS-1701_JERRY_011400_Final_N1&dur=6.006000&media_type=C&redirect_url=htt  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/636115d9-f505-11f1-9075-5aca3f07f3d9/426x240_511680?bcn=1&ca=0&cid=CU-01103_CUTLERS01103H_final_JN&dur=6.006000&media_type=C&redirect_url=h  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
-    Electric Now: https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n1/beacon/amg01705-amg01705c1-amgplt0020/79540046-f4f8-11f1-9337-c622b0a13ac4/426x240_511680?bcn=1&ca=0&cid=TheLibrariansTheNextChapter_Ep108_AndtheHangoverfromHell_Stereo&dur=6.00  || tried: 403 https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01705-amg01705c1-amgplt0020/playlist.m3u8 ; 403 https://amg01705-amg01705c1-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
   [live-content-cf.xumo.com]
     Wu Tang Collection: https://live-content-cf.xumo.com/2185/content/XM0SKO4IO2IQUT/24333477/0_368.ts
     FilmRise Películas Gratis: https://live-content-cf.xumo.com/260/content/XM0AKSI78C640E/27398300/0_128.ts
     FilmRise Western: https://live-content-cf.xumo.com/260/content/XM0RJOCYWKZYKU/22043153/0_016.ts
+  [amagi-guess-failed]
+    Nosey: https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/ts-us-e2-n2/beacon/amg00514-amg00514c7-amgplt0020/62aa3cc9-f505-11f1-a1f1-0e4fe794badd/426x240_511680?bcn=1&ca=0&cid=JS-1701_JERRY_011400_Final_N1&dur=6.006000&media_type=C&redirect_url=htt  || tried: 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c7-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c7-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Judge Nosey: https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n1/beacon/amg00514-amg00514c5-amgplt0020/636115d9-f505-11f1-9075-5aca3f07f3d9/426x240_511680?bcn=1&ca=0&cid=CU-01103_CUTLERS01103H_final_JN&dur=6.006000&media_type=C&redirect_url=h  || tried: 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c5-amgplt0020/playlist.m3u8 ; 403 https://amg00514-amg00514c5-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
+    Nosey Escándalos: https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/ts-us-w2-n2/beacon/amg00514-amg00514c13-amgplt0020/8cf089ac-f505-11f1-9550-2ea7fe90e9fc/1920x1080_4870800?bcn=1&ca=0&cid=MS-1767_MAURY_121312_es-la_DUB_8FEF40&dur=6.006000&media_type=C&red  || tried: 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist/amg00514-amg00514c13-amgplt0020/playlist.m3u8 ; 404 https://amg00514-amg00514c13-amgplt0020.playout.now3.amagi.tv/playlist.m3u8
   [live-content.cdn.xumo.com]
     Beyblade: https://live-content.cdn.xumo.com/2071/content/XM0QF29QYNW5LH/24097262/4_147.ts
     Beyond Belief: https://live-content.cdn.xumo.com/2070/content/XM0NN9Y6F9CR66/23308132/0_371.ts
