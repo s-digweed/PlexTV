@@ -1,9 +1,9 @@
-Plex VPN-free direct links  (2026-12-12 07:46 UTC)
-Channels checked: 1427   VPN-free: 891   Still Plex link (VPN needed): 536
+Plex VPN-free direct links  (2026-12-12 09:43 UTC)
+Channels checked: 1394   VPN-free: 874   Still Plex link (VPN needed): 520
 
-  direct (cached)              891
-  other host                   440
-  amagi-guess-failed           73
+  direct (cached)              874
+  other host                   429
+  amagi-guess-failed           68
   plex-404                     12
   plex-403                     5
   plex-500                     3
@@ -12,20 +12,14 @@ Channels checked: 1427   VPN-free: 891   Still Plex link (VPN needed): 536
   plex-504                     1
 
 Non-Amagi video hosts (candidates for future support):
-  live-content-cf.xumo.com                                     95
+  live-content-cf.xumo.com                                     91
   live-content.cdn.xumo.com                                    49
-  hls-beacons-us.xumo.com                                      19
+  hls-beacons-us.xumo.com                                      17
   cfvod.kaltura.com                                            9
   hls-beacons-eu.xumo.com                                      8
   cdn.pegasus.funkechannels.de                                 5
   o300801-mp-lura-live.fsy.nfl.com                             2
   content.galxy.tv                                             2
-  9e2698fd.wurl.com                                            1
-  67923b26.wurl.com                                            1
-  ca888b2b.wurl.com                                            1
-  fa942f77.wurl.com                                            1
-  a25cabe4.wurl.com                                            1
-  99dd446e.wurl.com                                            1
   e8df38f7.wurl.com                                            1
   8bf58746.wurl.com                                            1
   29d259f5.wurl.com                                            1
@@ -52,6 +46,12 @@ Non-Amagi video hosts (candidates for future support):
   c8358772.wurl.com                                            1
   6dce95a7.wurl.com                                            1
   42ad62be.wurl.com                                            1
+  8d9adf64.wurl.com                                            1
+  d6d8aa8c.wurl.com                                            1
+  ee7e2ed8.wurl.com                                            1
+  9f6dcb84.wurl.com                                            1
+  a77d3289.wurl.com                                            1
+  2ec72f3e.wurl.com                                            1
 
 Example segment URLs (for working out new patterns):
   [live-content-cf.xumo.com]
@@ -69,7 +69,7 @@ Example segment URLs (for working out new patterns):
   [hls-beacons-us.xumo.com]
     FilmRise Kids: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F2714%2Fcontent%2FXM0UMLTW1RV9E3%2F26636882%2Fsplit_202404292155%2F0_131_b.ts&aid=XM0UMLTW1RV9E3&eventType=ASSET&cid=88889315&did=19618a58832f4833&playId=1797051075062&eventSubType=playRequested&pid=2714
     FilmRise Concursos de Cocina: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F2648%2Fcontent%2FXM0A5YL4UQYAZ4%2F23825013%2F0_356.ts&aid=XM0A5YL4UQYAZ4&eventType=ASSET&cid=88889305&did=19618a58832f4833&playId=1797050769528&eventSubType=playInterval&pid=2648
-    FilmRise British TV: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F260%2Fcontent%2FXM0O2257YJX8O3%2F23406434%2Fsplit_202607290011%2F0_383_a.ts&aid=XM0O2257YJX8O3&eventType=ASSET&cid=88889304&did=19618a58832f4833&playId=1797050444056&eventSubType=playEnded&pid=260
+    Hearties Christmas: https://hls-beacons-us.xumo.com/hlsstream/v1/beacon?url=https%3A%2F%2Flive-content-cf.xumo.com%2F3965%2Fcontent%2FXM071WAKK07H2T%2F26055862%2F0_177.ts&aid=XM071WAKK07H2T&eventType=ASSET&cid=88889384&did=19618a58832f4833&playId=1797050837015&eventSubType=playInterval&pid=3965
   [cfvod.kaltura.com]
     KidsFlix: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_c6dumxjr/v/11/pv/1/ev/21/flavorId/1_rln4mzgb/name/a.mp4/index.m3u8/clipFrom/0/clipTo/480000/seg-80-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfYzZkdW14anIvdi8xMS9wdi8xL2V2LzIxL2ZsYXZvcklkLzFfcmxuNG16Z2IvbmFtZS9
     SKWAD: https://cfvod.kaltura.com/scf/hlsm/p/513551/sp/51355100/serveFlavor/entryId/1_108vibeh/clipTo/1800000/v/1/pv/1/ev/7/flavorId/1_r7cg3ig2/name/a.mp4/index.m3u8/seg-226-v1-a1.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZnZvZC5rYWx0dXJhLmNvbS9zY2YvaGxzbS9wLzUxMzU1MS9zcC81MTM1NTEwMC9zZXJ2ZUZsYXZvci9lbnRyeUlkLzFfMTA4dmliZWgvY2xpcFRvLzE4MDAwMDAvdi8xL3B2LzEvZXYvNy9mbGF2b3JJZC8xX3I3Y2czaWcyL2
