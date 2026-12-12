@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:19:30.317411+00:00",
+  "generated": "2026-12-12T01:48:59.027937+00:00",
   "channels": {
     "us": {
       "66635fc0ca7b22f4c3a2d743": {
@@ -43011,6 +43011,19 @@
         ],
         "region": "br"
       },
+      "69332c3c7e751889844fdfe5": {
+        "id": "646546f35db8ada4c8edd7e5-69332c3c7e751889844fdfe5",
+        "slug": "homeful-4",
+        "gridKey": "69332c3c7e751889844fdfe5",
+        "name": "Homeful",
+        "logo": "https://provider-static.plex.tv/epg/cms/production/b9704128-90e3-4540-a21b-6b750556d1bb/Plex_Homeful_Logo-white_1500x1000_-_Nerissa_Jones.png",
+        "callSign": "",
+        "key": "/library/parts/646546f35db8ada4c8edd7e5-69332c3c7e751889844fdfe5.m3u8",
+        "genres": [
+          "Food, Home & Culture"
+        ],
+        "region": "br"
+      },
       "5efe1de6e0b3f5003f5d9f88": {
         "id": "646546f35db8ada4c8edd7e5-5efe1de6e0b3f5003f5d9f88",
         "slug": "the-bob-ross-channel",
@@ -43227,19 +43240,6 @@
         "logo": "https://provider-static.plex.tv/epg/cms/production/f9b44328-8571-4e8a-9066-022bd8665082/cinepride-logo.png",
         "callSign": "",
         "key": "/library/parts/646546f35db8ada4c8edd7e5-62167144ab2095ca85353ad6.m3u8",
-        "genres": [
-          "Food, Home & Culture"
-        ],
-        "region": "br"
-      },
-      "69332c3c7e751889844fdfe5": {
-        "id": "646546f35db8ada4c8edd7e5-69332c3c7e751889844fdfe5",
-        "slug": "homeful-4",
-        "gridKey": "69332c3c7e751889844fdfe5",
-        "name": "Homeful",
-        "logo": "https://provider-static.plex.tv/epg/cms/production/b9704128-90e3-4540-a21b-6b750556d1bb/Plex_Homeful_Logo-white_1500x1000_-_Nerissa_Jones.png",
-        "callSign": "",
-        "key": "/library/parts/646546f35db8ada4c8edd7e5-69332c3c7e751889844fdfe5.m3u8",
         "genres": [
           "Food, Home & Culture"
         ],
