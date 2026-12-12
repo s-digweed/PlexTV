@@ -1,10 +1,9 @@
-Plex VPN-free direct links  (2026-12-12 10:49 UTC)
+Plex VPN-free direct links  (2026-12-12 12:19 UTC)
 Channels checked: 1427   VPN-free: 888   Still Plex link (VPN needed): 539
 
-  direct (cached)              874
+  direct (cached)              888
   other host                   443
   amagi-guess-failed           73
-  direct (new)                 14
   plex-404                     12
   plex-403                     5
   plex-500                     3
@@ -21,17 +20,17 @@ Non-Amagi video hosts (candidates for future support):
   cdn.pegasus.funkechannels.de                                 5
   o300801-mp-lura-live.fsy.nfl.com                             2
   content.galxy.tv                                             2
-  9e2698fd.wurl.com                                            1
-  67923b26.wurl.com                                            1
   amc-amcpresents-1-us.plex.wurl.tv                            1
+  67923b26.wurl.com                                            1
+  9e2698fd.wurl.com                                            1
   ca888b2b.wurl.com                                            1
   amc-networks-acorntvmysteries-1-us.plex.wurl.tv              1
-  99dd446e.wurl.com                                            1
   fa942f77.wurl.com                                            1
   a25cabe4.wurl.com                                            1
+  99dd446e.wurl.com                                            1
+  amc-allblk-gems-1-us.plex.wurl.tv                            1
   e8df38f7.wurl.com                                            1
   8bf58746.wurl.com                                            1
-  amc-allblk-gems-1-us.plex.wurl.tv                            1
   29d259f5.wurl.com                                            1
   4b85927c.wurl.com                                            1
   fc68c857.wurl.com                                            1
