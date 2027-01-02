@@ -1,0 +1,207 @@
+name: Generate Plex Playlists
+
+on:
+  schedule:
+    # Daily backup only (full EPG). cron-job.org drives the regular runs
+    # via workflow_dispatch: EPG every 3h + M3U-only every 3h (offset).
+    - cron: "17 3 * * *"
+
+  workflow_dispatch:
+    inputs:
+      regions:
+        description: "Space-separated region codes (blank = all)"
+        required: false
+        default: ""
+      refresh_channels:
+        description: "Force re-fetch channels.json? (true / false)"
+        required: false
+        default: "false"
+      no_epg:
+        description: "Skip EPG generation? (true / false)"
+        required: false
+        default: "false"
+      days:
+        description: "Days of EPG to fetch"
+        required: false
+        default: "2"
+
+  push:
+    paths:
+      - "generate.py"
+      - "status_page.py"
+      - ".github/workflows/generate.yml"
+
+# One run at a time: every run force-pushes a fresh single commit, so two
+# overlapping runs must queue, never race.
+concurrency:
+  group: plextv
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Verify Plex token
+        env:
+          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, sys, requests
+
+          token = os.environ.get("PLEX_TOKEN", "").strip()
+          if not token:
+              print("::error title=Plex token::PLEX_TOKEN secret is empty or unset.")
+              sys.exit(1)
+
+          try:
+              r = requests.get(
+                  "https://plex.tv/api/v2/user",
+                  headers={
+                      "Accept": "application/json",
+                      "X-Plex-Token": token,
+                      "X-Plex-Client-Identifier": "plextv-actions-healthcheck",
+                  },
+                  timeout=30,
+              )
+          except Exception as e:
+              print(f"::error title=Plex token::Health-check request failed: {e}")
+              sys.exit(1)
+
+          if r.status_code == 200:
+              print("Plex token OK — authenticated.")
+          elif r.status_code in (401, 403):
+              print(f"::error title=Plex token DEAD::HTTP {r.status_code} — "
+                    "token rejected. Every stream URL is dead until you rotate "
+                    "PLEX_TOKEN (re-run PIN auth and update the repo secret). "
+                    "Regeneration skipped to protect the last-good playlists.")
+              sys.exit(1)
+          else:
+              print(f"::warning title=Plex token::Unexpected HTTP {r.status_code} "
+                    "from health check — continuing, but keep an eye on output.")
+          PY
+
+      - name: Build command
+        id: cmd
+        run: |
+          CMD="python generate.py"
+          NO_EPG_RUN="false"
+
+          REGIONS="${{ github.event.inputs.regions }}"
+          if [ -n "$REGIONS" ]; then
+            CMD="$CMD --regions $REGIONS"
+          fi
+
+          REFRESH="${{ github.event.inputs.refresh_channels }}"
+          if [ "$REFRESH" = "true" ]; then
+            CMD="$CMD --refresh-channels"
+          fi
+
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            CMD="$CMD --refresh-channels"
+            SCHED="${{ github.event.schedule }}"
+            if [ "$SCHED" != "17 3 * * *" ] && [ "$SCHED" != "17 15 * * *" ]; then
+              CMD="$CMD --no-epg"
+              NO_EPG_RUN="true"
+            fi
+          fi
+
+          NO_EPG="${{ github.event.inputs.no_epg }}"
+          if [ "$NO_EPG" = "true" ]; then
+            CMD="$CMD --no-epg"
+            NO_EPG_RUN="true"
+          fi
+
+          DAYS="${{ github.event.inputs.days }}"
+          if [ -n "$DAYS" ] && [ "$DAYS" != "2" ]; then
+            CMD="$CMD --days $DAYS"
+          fi
+
+          echo "cmd=$CMD" >> "$GITHUB_OUTPUT"
+          echo "no_epg_run=$NO_EPG_RUN" >> "$GITHUB_OUTPUT"
+          echo "Running: $CMD"
+
+      - name: Generate playlists & EPG
+        env:
+          PLEX_TOKEN: ${{ secrets.PLEX_TOKEN }}
+        run: ${{ steps.cmd.outputs.cmd }}
+
+      - name: Commit & push (single commit, no history)
+        run: |
+          # main is kept as ONE commit holding the latest files: each run
+          # replaces it instead of adding to it, so the repo never bloats again.
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Files this run publishes (same lists as before)
+          if [ "${{ steps.cmd.outputs.no_epg_run }}" = "true" ]; then
+            OUT="playlists/*.m3u playlists/direct_report.txt channels.json direct_urls.json status.json status_state.json"
+          else
+            OUT="playlists channels.json direct_urls.json status.json status_state.json"
+          fi
+
+          # Park the generated files outside the repo
+          STAGE="$RUNNER_TEMP/out"
+          rm -rf "$STAGE"; mkdir -p "$STAGE"
+          for f in $OUT; do
+            if [ -e "$f" ]; then cp -r --parents "$f" "$STAGE/"; fi
+          done
+
+          for attempt in 1 2 3; do
+            # Start from the LATEST main, so a script edit pushed mid-run is kept
+            git fetch --depth 1 origin main
+            REMOTE=$(git rev-parse FETCH_HEAD)
+            git checkout -q -f --detach "$REMOTE"
+            git clean -fdq
+            cp -r "$STAGE"/. .
+
+            git add -A
+            if git diff --cached --quiet "$REMOTE"; then
+              echo "Nothing changed – skipping commit."
+              exit 0
+            fi
+
+            # One parentless commit = no history kept
+            TIMESTAMP=$(date -u "+%Y-%m-%d %H:%M UTC")
+            TREE=$(git write-tree)
+            NEW=$(git commit-tree "$TREE" -m "chore: regenerate playlists @ ${TIMESTAMP} [skip ci]")
+
+            # Only replace main if nobody pushed since the fetch above
+            if git push --force-with-lease=main:"$REMOTE" origin "$NEW":refs/heads/main; then
+              echo "Pushed single commit $NEW"
+              exit 0
+            fi
+            echo "main moved during the run – retrying ($attempt/3)"
+            sleep 5
+          done
+          echo "::error::Could not push after 3 attempts"
+          exit 1
+
+      - name: Upload artifact (debug)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playlists-${{ github.run_number }}
+          path: |
+            playlists/
+            channels.json
+            direct_urls.json
+          retention-days: 3
